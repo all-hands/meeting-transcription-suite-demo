@@ -1,0 +1,33 @@
+[Unit]
+Description=Meeting Transcription Suite (Streamlit web app, CPU container)
+Documentation=man:podman-systemd.unit(5)
+
+[Container]
+Image=localhost/meeting-transcription:latest
+Pull=never
+ContainerName=meeting-transcription
+
+# SECURITY: publish on the host's loopback only. The image CMD binds 0.0.0.0 inside
+# the container (overriding .streamlit/config.toml's deliberate 127.0.0.1
+# binding), so the published side carries the repo's privacy stance: the
+# local audio/token UI is not exposed to the LAN by default. Swap to
+# 8501:8501 to serve the LAN deliberately.
+PublishPort=127.0.0.1:8501:8501
+
+UserNS=keep-id:uid=1000,gid=1000
+
+Volume=%h/meeting-recordings:/recordings:Z
+
+Volume=meeting-transcription-hf:/data:U
+
+HealthCmd=python -c "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8501/_stcore/health', timeout=4).status == 200 else 1)"
+HealthInterval=30s
+HealthTimeout=5s
+HealthStartPeriod=60s
+HealthRetries=3
+
+[Service]
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

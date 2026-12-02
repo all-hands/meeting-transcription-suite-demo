@@ -1,0 +1,36 @@
+.venv
+.git
+.github
+.pytest_cache
+data
+downloads
+models
+deploy
+
+# INVARIANT: live_sessions/ holds real recordings and transcripts that the
+# app writes at run time, and bench_out/ holds transcripts from local runs.
+# Both must stay out of the image.
+live_sessions
+bench_out
+
+__pycache__
+pages/__pycache__
+engine/__pycache__
+**/*.pyc
+**/secrets.toml
+**/.env*
+**/*.wav
+!demo/sample/*.wav
+**/*.mp3
+**/*.flac
+**/*.m4a
+**/*.ogg
+**/*.mp4
+**/*.mov
+**/*.mkv
+**/*.bin
+**/*.pt
+**/*.ckpt
+**/*.safetensors
+**/*.gguf
+**/*.onnx

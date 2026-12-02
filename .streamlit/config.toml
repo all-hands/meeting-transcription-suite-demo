@@ -1,0 +1,14 @@
+[theme]
+primaryColor     = "#FF8C00"   # orange — keep in sync with HIGHLIGHT_ORANGE in chart_kit.py
+backgroundColor  = "#0E1117"   # dark background
+secondaryBackgroundColor = "#161B22"
+textColor        = "#E6EDF3"
+font             = "sans serif"
+
+[server]
+address          = "127.0.0.1"   # loopback only: no LAN exposure of the local audio/token UI
+headless         = true        # don't auto-open browser on remote machines
+runOnSave        = false
+
+[browser]
+gatherUsageStats = false       # disable telemetry

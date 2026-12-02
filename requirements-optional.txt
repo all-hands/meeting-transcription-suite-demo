@@ -1,0 +1,14 @@
+anthropic>=2.3.0
+google-genai>=3.0.0
+
+nltk>=3.9.1
+
+transformers>=5.10.0
+accelerate>=1.15.0
+mistral-common[audio]
+
+librosa>=0.11,<1
+
+nvidia-cublas-cu12
+
+pyloudnorm>=0.2.0

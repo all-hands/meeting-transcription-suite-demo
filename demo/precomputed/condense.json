@@ -1,0 +1,85 @@
+{
+  "_note": "Precomputed results for the fictional meeting's diarized transcript, replayed by demo mode. Invented, like the meeting.",
+  "source": "fictional_meeting_diarized.json",
+  "source_sha256": "06310af2cc26d106dac218484e51a4a98d3dfeb9ac621fe2d2d89fae0f239e22",
+  "made_with": "written by hand in the shape of the engine's output; no model was run",
+  "single": {
+    "chronological|gentle|ts": {
+      "elapsed": 7.8,
+      "text": "### Part 1\n[SPEAKER_00] Welcome to the weekly sync of the Lantern and Kettle Imaginary Bakery Guild. [00:00 - 00:06]\n[SPEAKER_01] Captain Marmalade reports that the moon oven reached four hundred degrees on Tuesday, a new record. [00:07 - 00:13]\n[SPEAKER_00] Asks Professor Quibble how the cloud croissants are coming along. [00:14 - 00:18]\n[SPEAKER_02] Slowly: they keep floating off the cooling rack, so each one is tied down with liquorice string. [00:19 - 00:26]\n[SPEAKER_03] Dot Wobbleworth asks to order more liquorice; only seven metres are left. [00:26 - 00:31]\n[SPEAKER_00] Agreed. Dot is to order forty metres before Friday. [00:32 - 00:36]\n[SPEAKER_01] The pretend inspectors from Puddleford visit next Thursday, so the counters must sparkle. [00:37 - 00:43]\n[SPEAKER_02] Will polish the counters on Wednesday evening. [00:44 - 00:47]\n[SPEAKER_00] Decisions: forty metres of liquorice, clean counters by Wednesday, and the croissants stay tied down. [00:48 - 00:56]\n"
+    },
+    "chronological|gentle|no-ts": {
+      "elapsed": 7.8,
+      "text": "### Part 1\n[SPEAKER_00] Welcome to the weekly sync of the Lantern and Kettle Imaginary Bakery Guild.\n[SPEAKER_01] Captain Marmalade reports that the moon oven reached four hundred degrees on Tuesday, a new record.\n[SPEAKER_00] Asks Professor Quibble how the cloud croissants are coming along.\n[SPEAKER_02] Slowly: they keep floating off the cooling rack, so each one is tied down with liquorice string.\n[SPEAKER_03] Dot Wobbleworth asks to order more liquorice; only seven metres are left.\n[SPEAKER_00] Agreed. Dot is to order forty metres before Friday.\n[SPEAKER_01] The pretend inspectors from Puddleford visit next Thursday, so the counters must sparkle.\n[SPEAKER_02] Will polish the counters on Wednesday evening.\n[SPEAKER_00] Decisions: forty metres of liquorice, clean counters by Wednesday, and the croissants stay tied down.\n"
+    },
+    "chronological|standard|ts": {
+      "elapsed": 6.1,
+      "text": "### Part 1\n- The moon oven reached a record four hundred degrees on Tuesday (Captain Marmalade). [00:07 - 00:13]\n- The cloud croissants are progressing slowly: they float off the cooling rack and are tied down with liquorice string. [00:19 - 00:25]\n- Only seven metres of liquorice string are left (Dot Wobbleworth). [00:26 - 00:31]\n- Dot will order forty metres of liquorice before Friday. [00:32 - 00:36]\n- Pretend inspectors from Puddleford visit next Thursday; the counters must sparkle. [00:37 - 00:43]\n- The counters will be polished on Wednesday evening. [00:44 - 00:47]\n- Decisions: forty metres of liquorice, clean counters by Wednesday, croissants stay tied down. [00:48 - 00:56]\n"
+    },
+    "chronological|standard|no-ts": {
+      "elapsed": 6.1,
+      "text": "### Part 1\n- The moon oven reached a record four hundred degrees on Tuesday (Captain Marmalade).\n- The cloud croissants are progressing slowly: they float off the cooling rack and are tied down with liquorice string.\n- Only seven metres of liquorice string are left (Dot Wobbleworth).\n- Dot will order forty metres of liquorice before Friday.\n- Pretend inspectors from Puddleford visit next Thursday; the counters must sparkle.\n- The counters will be polished on Wednesday evening.\n- Decisions: forty metres of liquorice, clean counters by Wednesday, croissants stay tied down.\n"
+    },
+    "chronological|ruthless|ts": {
+      "elapsed": 4.2,
+      "text": "### Part 1\n- Dot orders forty metres of liquorice before Friday. [00:32 - 00:36]\n- Counters polished by Wednesday evening for the Puddleford inspection next Thursday. [00:37 - 00:47]\n- Croissants stay tied down; the moon oven hit a record four hundred degrees. [00:07 - 00:25]\n"
+    },
+    "chronological|ruthless|no-ts": {
+      "elapsed": 4.2,
+      "text": "### Part 1\n- Dot orders forty metres of liquorice before Friday.\n- Counters polished by Wednesday evening for the Puddleford inspection next Thursday.\n- Croissants stay tied down; the moon oven hit a record four hundred degrees.\n"
+    },
+    "per-speaker|gentle|ts": {
+      "elapsed": 18.7,
+      "text": "### SPEAKER_00 (Part 1)\nOpens the weekly sync of the Lantern and Kettle Imaginary Bakery Guild. [00:00 - 00:06]\nAsks Professor Quibble how the cloud croissants are coming along. [00:14 - 00:18]\nAgrees to more liquorice and asks Dot to order forty metres before Friday. [00:32 - 00:36]\nSums up the decisions: forty metres of liquorice, clean counters by Wednesday, and the croissants stay tied down. [00:48 - 00:56]\n\n### SPEAKER_01 (Part 2)\nCaptain Marmalade here: the moon oven reached four hundred degrees on Tuesday, a new record. [00:07 - 00:13]\nThe pretend inspectors from Puddleford visit next Thursday, so the counters must sparkle. [00:37 - 00:43]\n\n### SPEAKER_02 (Part 3)\nThe cloud croissants are coming along slowly; they keep floating off the cooling rack, so each one is tied down with liquorice string. [00:19 - 00:26]\nWill polish the counters on Wednesday evening. [00:44 - 00:47]\n\n### SPEAKER_03 (Part 4)\nWobbleworth speaking: could we order more liquorice? Only seven metres are left. [00:26 - 00:31]\n"
+    },
+    "per-speaker|gentle|no-ts": {
+      "elapsed": 18.7,
+      "text": "### SPEAKER_00 (Part 1)\nOpens the weekly sync of the Lantern and Kettle Imaginary Bakery Guild.\nAsks Professor Quibble how the cloud croissants are coming along.\nAgrees to more liquorice and asks Dot to order forty metres before Friday.\nSums up the decisions: forty metres of liquorice, clean counters by Wednesday, and the croissants stay tied down.\n\n### SPEAKER_01 (Part 2)\nCaptain Marmalade here: the moon oven reached four hundred degrees on Tuesday, a new record.\nThe pretend inspectors from Puddleford visit next Thursday, so the counters must sparkle.\n\n### SPEAKER_02 (Part 3)\nThe cloud croissants are coming along slowly; they keep floating off the cooling rack, so each one is tied down with liquorice string.\nWill polish the counters on Wednesday evening.\n\n### SPEAKER_03 (Part 4)\nWobbleworth speaking: could we order more liquorice? Only seven metres are left.\n"
+    },
+    "per-speaker|standard|ts": {
+      "elapsed": 14.6,
+      "text": "### SPEAKER_00 (Part 1)\n- Opens the weekly guild sync. [00:00 - 00:06]\n- Asks for an update on the cloud croissants. [00:14 - 00:18]\n- Asks Dot to order forty metres of liquorice before Friday. [00:32 - 00:36]\n- Decisions: forty metres of liquorice, clean counters by Wednesday, croissants stay tied down. [00:48 - 00:56]\n\n### SPEAKER_01 (Part 2)\n- The moon oven reached a record four hundred degrees on Tuesday. [00:09 - 00:13]\n- Pretend inspectors from Puddleford visit next Thursday; the counters must sparkle. [00:37 - 00:43]\n\n### SPEAKER_02 (Part 3)\n- The cloud croissants float off the cooling rack; each is tied down with liquorice string. [00:19 - 00:25]\n- Will polish the counters on Wednesday evening. [00:44 - 00:47]\n\n### SPEAKER_03 (Part 4)\n- Asks for more liquorice: only seven metres left. [00:26 - 00:31]\n"
+    },
+    "per-speaker|standard|no-ts": {
+      "elapsed": 14.6,
+      "text": "### SPEAKER_00 (Part 1)\n- Opens the weekly guild sync.\n- Asks for an update on the cloud croissants.\n- Asks Dot to order forty metres of liquorice before Friday.\n- Decisions: forty metres of liquorice, clean counters by Wednesday, croissants stay tied down.\n\n### SPEAKER_01 (Part 2)\n- The moon oven reached a record four hundred degrees on Tuesday.\n- Pretend inspectors from Puddleford visit next Thursday; the counters must sparkle.\n\n### SPEAKER_02 (Part 3)\n- The cloud croissants float off the cooling rack; each is tied down with liquorice string.\n- Will polish the counters on Wednesday evening.\n\n### SPEAKER_03 (Part 4)\n- Asks for more liquorice: only seven metres left.\n"
+    },
+    "per-speaker|ruthless|ts": {
+      "elapsed": 10.1,
+      "text": "### SPEAKER_00 (Part 1)\n- Liquorice ordered by Friday, counters clean by Wednesday, croissants stay tied down. [00:32 - 00:56]\n\n### SPEAKER_01 (Part 2)\n- Moon oven record: four hundred degrees. [00:09 - 00:13]\n- Puddleford inspection next Thursday. [00:37 - 00:43]\n\n### SPEAKER_02 (Part 3)\n- Croissants tied down with liquorice; counters polished Wednesday evening. [00:19 - 00:47]\n\n### SPEAKER_03 (Part 4)\n- Liquorice is running low (seven metres left). [00:26 - 00:31]\n"
+    },
+    "per-speaker|ruthless|no-ts": {
+      "elapsed": 10.1,
+      "text": "### SPEAKER_00 (Part 1)\n- Liquorice ordered by Friday, counters clean by Wednesday, croissants stay tied down.\n\n### SPEAKER_01 (Part 2)\n- Moon oven record: four hundred degrees.\n- Puddleford inspection next Thursday.\n\n### SPEAKER_02 (Part 3)\n- Croissants tied down with liquorice; counters polished Wednesday evening.\n\n### SPEAKER_03 (Part 4)\n- Liquorice is running low (seven metres left).\n"
+    }
+  },
+  "compare": {
+    "settings": "chronological|standard|ts",
+    "slots": [
+      {
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct",
+        "elapsed": 8.9,
+        "text": "### Part 1\n- Moon oven: record four hundred degrees on Tuesday. [00:07 - 00:13]\n- Cloud croissants float off the cooling rack, so they are tied down with liquorice string. [00:19 - 00:25]\n- Liquorice is down to seven metres; Dot will order forty metres before Friday. [00:26 - 00:36]\n- Puddleford's pretend inspectors visit next Thursday; counters to be polished on Wednesday evening. [00:37 - 00:47]\n- Agreed: forty metres of liquorice, clean counters by Wednesday, croissants stay tied down. [00:48 - 00:56]\n"
+      },
+      {
+        "provider": "ollama",
+        "model": "mistral-nemo:12b",
+        "elapsed": 14.6,
+        "text": "### Part 1\n- Captain Marmalade: the moon oven set a new record of four hundred degrees on Tuesday. [00:07 - 00:13]\n- Professor Quibble: the cloud croissants keep floating away and are now tied down with liquorice string. [00:19 - 00:25]\n- Dot Wobbleworth: only seven metres of liquorice remain; asks for more. [00:26 - 00:31]\n- Chair: Dot to order forty metres of liquorice before Friday. [00:32 - 00:36]\n- Captain Marmalade: pretend inspectors from Puddleford next Thursday; counters must sparkle. [00:37 - 00:43]\n- Professor Quibble: will polish the counters on Wednesday evening. [00:44 - 00:47]\n- Chair: decisions confirmed (liquorice, counters, croissants). [00:48 - 00:56]\n"
+      },
+      {
+        "provider": "ollama",
+        "model": "gemma2:9b",
+        "elapsed": 11.3,
+        "text": "### Part 1\n- The moon oven reached 400 degrees on Tuesday, a new record. [00:07 - 00:13]\n- Cloud croissants are tied down with liquorice string because they float off the rack. [00:19 - 00:25]\n- Order forty metres of liquorice before Friday (seven metres left). [00:26 - 00:36]\n- Clean the counters by Wednesday for next Thursday's inspection. [00:37 - 00:47]\n- Croissants stay tied down. [00:48 - 00:56]\n"
+      },
+      {
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "elapsed": 3.4,
+        "text": "### Part 1\n- The moon oven reached a record four hundred degrees on Tuesday. [00:07 - 00:13]\n- Cloud croissants keep floating off the cooling rack; each is tied down with liquorice string. [00:19 - 00:25]\n- Seven metres of liquorice remain; Dot will order forty metres before Friday. [00:26 - 00:36]\n- Pretend inspectors from Puddleford visit next Thursday, so the counters must sparkle. [00:37 - 00:43]\n- The counters will be polished on Wednesday evening. [00:44 - 00:47]\n- Decisions: forty metres of liquorice, clean counters by Wednesday, croissants stay tied down. [00:48 - 00:56]\n"
+      }
+    ]
+  }
+}

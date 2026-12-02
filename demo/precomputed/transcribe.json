@@ -1,0 +1,2579 @@
+{
+ "source": "demo/sample/fictional_meeting.wav",
+ "source_sha256": "b20e5842f2ab9d6c419a091707d957791f722e46e31b64e8ade2a37f121bcd86",
+ "made_with": "real runs of the transcription CLI on an NVIDIA GPU with 16 GB, default preprocessing",
+ "runs": {
+  "canary_qwen|nvidia/canary-qwen-2.5b|asr-only": {
+   "backend": "canary_qwen",
+   "model": "nvidia/canary-qwen-2.5b",
+   "diarized": false,
+   "elapsed": 97.8,
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 30.0,
+     "speaker": null,
+     "text": "Good morning, everyone, and welcome to the weekly Sync of the Lantern and Kettle Imaginary Bakery Guild. Morning, Captain Marnellate here. The moon oven reached 400 degrees on Tuesday, a new record. Wonderful, Professor Quiddle, how are the cloud croissants coming along? Slowly, they keep floating off the cooling rack, so we tied each one down with licorice string. Dot Wobble Earth speaking, could we order more licorice?"
+    },
+    {
+     "start": 30.0,
+     "end": 58.432,
+     "speaker": null,
+     "text": "have only seven meters left agreed dot please order 40 meters before friday one more thing the pretend inspectors from pudleford visited next thursday so the counters must sparkle i will polish the counters on wednesday evening then the decisions are 40 meters of lacrosse clean counters by wednesday and croissants stay tied down thank you all"
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: canary_qwen\n  Audio: fictional_meeting.wav\n============================================================\n\n[canary-qwen] Loading nvidia/canary-qwen-2.5b ...\n[canary-qwen] Transcribing in 30-second chunks (2 chunks total) …\n[canary-qwen] chunk 1/2  (   0.0s –   30.0s)   68 words\n[canary-qwen] chunk 2/2  (  30.0s –   58.4s)   57 words\n[canary-qwen] Done — 2 segments\n\n============================================================\n  Results (2 segments, 94.3s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "canary_qwen|nvidia/canary-qwen-2.5b|diarized": {
+   "backend": "canary_qwen",
+   "model": "nvidia/canary-qwen-2.5b",
+   "diarized": true,
+   "elapsed": 99.9,
+   "segments": [
+    {
+     "start": 1.01,
+     "end": 6.798,
+     "speaker": "SPEAKER_00",
+     "text": "Good morning, everyone, and welcome to the weekly Sync of the Lantern and Kettle Imaginary Bakery"
+    },
+    {
+     "start": 7.827,
+     "end": 13.21,
+     "speaker": "SPEAKER_02",
+     "text": "Guild. Morning, Captain Marnellate here. The moon oven reached 400 degrees on Tuesday, a new"
+    },
+    {
+     "start": 14.189,
+     "end": 18.34,
+     "speaker": "SPEAKER_00",
+     "text": "record. Wonderful, Professor Quiddle, how are the cloud croissants coming along?"
+    },
+    {
+     "start": 19.319,
+     "end": 25.293,
+     "speaker": "SPEAKER_03",
+     "text": "Slowly, they keep floating off the cooling rack, so we tied each one down with licorice"
+    },
+    {
+     "start": 26.423,
+     "end": 30.0,
+     "speaker": "SPEAKER_01",
+     "text": "string. Dot Wobble Earth speaking, could we order more licorice?"
+    },
+    {
+     "start": 30.0,
+     "end": 31.722,
+     "speaker": "SPEAKER_01",
+     "text": "have only seven meters left"
+    },
+    {
+     "start": 32.87,
+     "end": 36.245,
+     "speaker": "SPEAKER_00",
+     "text": "agreed dot please order 40 meters before friday"
+    },
+    {
+     "start": 37.409,
+     "end": 43.771,
+     "speaker": "SPEAKER_02",
+     "text": "one more thing the pretend inspectors from pudleford visited next thursday so the counters must sparkle i"
+    },
+    {
+     "start": 44.682,
+     "end": 47.281,
+     "speaker": "SPEAKER_03",
+     "text": "will polish the counters on wednesday evening"
+    },
+    {
+     "start": 48.361,
+     "end": 55.972,
+     "speaker": "SPEAKER_00",
+     "text": "then the decisions are 40 meters of lacrosse clean counters by wednesday and croissants stay tied down thank you all"
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: canary_qwen\n  Audio: fictional_meeting.wav\n============================================================\n\n[canary-qwen] Loading nvidia/canary-qwen-2.5b ...\n[canary-qwen] Transcribing in 30-second chunks (2 chunks total) …\n[canary-qwen] chunk 1/2  (   0.0s –   30.0s)   68 words\n[canary-qwen] chunk 2/2  (  30.0s –   58.4s)   57 words\n[canary-qwen] Done — 2 segments\n\n============================================================\n  Diarization: pyannote (pyannote/speaker-diarization-community-1)\n  Speakers: auto-detect\n============================================================\n\n[diarization] Loading pipeline: pyannote/speaker-diarization-community-1\n[diarization] Processing (auto speaker count) ...\n\n[diarization] Done — 4 speakers, 9 segments\n\n============================================================\n  Results (10 segments, 96.4s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "canary|nvidia/canary-180m-flash|asr-only": {
+   "backend": "canary",
+   "model": "nvidia/canary-180m-flash",
+   "diarized": false,
+   "elapsed": 20.0,
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 16.48,
+     "speaker": null,
+     "text": "Good morning, everyone, and welcome keep floating off the cooling rack, so we tied each one with licorice's peaking, could we order more licorice?"
+    },
+    {
+     "start": 30.0,
+     "end": 45.519999999999996,
+     "speaker": null,
+     "text": "I've only seven minutes left .''Agreed dot please order forty meters before Friday.' 'One more thing.' They pretend inspectors from Padeliffordsisited next Thursday, so the counters must sparkle.' 'I will polish the counters on Wednesday evening'. 'Then the decisions are forty meters, by Wednesday,' and croissants tied down,''''.' 'Thank you all.' 'Thank"
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: canary\n  Audio: fictional_meeting.wav\n============================================================\n\n[canary] Loading nvidia/canary-180m-flash ...\n\n[canary] Transcribing in 30-second chunks to prevent OOM ...\n\n[canary] Done — 2 segments (utterance-level timestamps)\n\n============================================================\n  Results (2 segments, 16.6s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "canary|nvidia/canary-180m-flash|diarized": {
+   "backend": "canary",
+   "model": "nvidia/canary-180m-flash",
+   "diarized": true,
+   "elapsed": 14.8,
+   "segments": [
+    {
+     "start": 1.01,
+     "end": 6.798,
+     "speaker": "SPEAKER_00",
+     "text": "Good morning, everyone, and welcome keep floating off the cooling"
+    },
+    {
+     "start": 7.827,
+     "end": 13.21,
+     "speaker": "SPEAKER_02",
+     "text": "rack, so we tied each one with licorice's peaking, could"
+    },
+    {
+     "start": 14.189,
+     "end": 16.48,
+     "speaker": "SPEAKER_00",
+     "text": "we order more licorice?"
+    },
+    {
+     "start": 30.0,
+     "end": 31.722,
+     "speaker": "SPEAKER_01",
+     "text": "I've only seven minutes left .''Agreed dot"
+    },
+    {
+     "start": 32.87,
+     "end": 36.245,
+     "speaker": "SPEAKER_00",
+     "text": "please order forty meters before Friday.' 'One more thing.' They pretend inspectors from Padeliffordsisited next"
+    },
+    {
+     "start": 37.409,
+     "end": 43.771,
+     "speaker": "SPEAKER_02",
+     "text": "Thursday, so the counters must sparkle.' 'I will polish the counters on Wednesday evening'. 'Then the decisions are forty meters, by Wednesday,' and croissants tied down,''''.'"
+    },
+    {
+     "start": 44.682,
+     "end": 45.52,
+     "speaker": "SPEAKER_03",
+     "text": "'Thank you all.' 'Thank"
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: canary\n  Audio: fictional_meeting.wav\n============================================================\n\n[canary] Loading nvidia/canary-180m-flash ...\n\n[canary] Transcribing in 30-second chunks to prevent OOM ...\n\n[canary] Done — 2 segments (utterance-level timestamps)\n\n============================================================\n  Diarization: pyannote (pyannote/speaker-diarization-community-1)\n  Speakers: auto-detect\n============================================================\n\n[diarization] Loading pipeline: pyannote/speaker-diarization-community-1\n[diarization] Processing (auto speaker count) ...\n\n[diarization] Done — 4 speakers, 9 segments\n\n============================================================\n  Results (7 segments, 11.5s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "canary|nvidia/canary-1b-flash|asr-only": {
+   "backend": "canary",
+   "model": "nvidia/canary-1b-flash",
+   "diarized": false,
+   "elapsed": 19.3,
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 18.400000000000002,
+     "speaker": null,
+     "text": "Good morning everyone and welcome to the weekly Sink of the Lantern and Kettle Imaginary Bakery Guild Morning Captain Marlade here the moon even reached four hundred degrees on Tuesday on record Wonderful Professor Quinnel how are the cloud croissants coming along Slowly they keep floating with liquorice string Dot wobble earth's peaking could we order more liquorice"
+    },
+    {
+     "start": 30.0,
+     "end": 32.0,
+     "speaker": null,
+     "text": "I have only seven meters left ."
+    },
+    {
+     "start": 32.0,
+     "end": 35.6,
+     "speaker": null,
+     "text": "Agreed dot please order forty meters before Friday ."
+    },
+    {
+     "start": 35.6,
+     "end": 40.8,
+     "speaker": null,
+     "text": "One more thing the pretend inspectors from Puddley are busy next Thursday so the counters must sparkle ."
+    },
+    {
+     "start": 40.8,
+     "end": 46.56,
+     "speaker": null,
+     "text": "I will polish the counters by Wednesday and croissants clean by Wednesday and stay tied down thank you all"
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: canary\n  Audio: fictional_meeting.wav\n============================================================\n\n[canary] Loading nvidia/canary-1b-flash ...\n\n[canary] Transcribing in 30-second chunks to prevent OOM ...\n\n[canary] Done — 5 segments (utterance-level timestamps)\n\n============================================================\n  Results (5 segments, 15.9s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "canary|nvidia/canary-1b-flash|diarized": {
+   "backend": "canary",
+   "model": "nvidia/canary-1b-flash",
+   "diarized": true,
+   "elapsed": 23.0,
+   "segments": [
+    {
+     "start": 1.01,
+     "end": 6.798,
+     "speaker": "SPEAKER_00",
+     "text": "Good morning everyone and welcome to the weekly Sink of the Lantern and Kettle Imaginary Bakery Guild Morning Captain Marlade here the"
+    },
+    {
+     "start": 7.827,
+     "end": 13.21,
+     "speaker": "SPEAKER_02",
+     "text": "moon even reached four hundred degrees on Tuesday on record Wonderful Professor Quinnel how are the cloud croissants coming along"
+    },
+    {
+     "start": 14.189,
+     "end": 18.34,
+     "speaker": "SPEAKER_00",
+     "text": "Slowly they keep floating with liquorice string Dot wobble earth's peaking could we order more liquorice"
+    },
+    {
+     "start": 30.0,
+     "end": 32.0,
+     "speaker": "SPEAKER_01",
+     "text": "I have only seven meters left ."
+    },
+    {
+     "start": 32.0,
+     "end": 35.6,
+     "speaker": "SPEAKER_00",
+     "text": "Agreed dot please order forty meters before Friday ."
+    },
+    {
+     "start": 35.6,
+     "end": 36.245,
+     "speaker": "SPEAKER_00",
+     "text": "One more thing"
+    },
+    {
+     "start": 37.409,
+     "end": 40.8,
+     "speaker": "SPEAKER_02",
+     "text": "the pretend inspectors from Puddley are busy next Thursday so the counters must sparkle ."
+    },
+    {
+     "start": 40.8,
+     "end": 43.771,
+     "speaker": "SPEAKER_02",
+     "text": "I will polish the counters by Wednesday and croissants clean by Wednesday"
+    },
+    {
+     "start": 44.682,
+     "end": 46.56,
+     "speaker": "SPEAKER_03",
+     "text": "and stay tied down thank you all"
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: canary\n  Audio: fictional_meeting.wav\n============================================================\n\n[canary] Loading nvidia/canary-1b-flash ...\n\n[canary] Transcribing in 30-second chunks to prevent OOM ...\n\n[canary] Done — 5 segments (utterance-level timestamps)\n\n============================================================\n  Diarization: pyannote (pyannote/speaker-diarization-community-1)\n  Speakers: auto-detect\n============================================================\n\n[diarization] Loading pipeline: pyannote/speaker-diarization-community-1\n[diarization] Processing (auto speaker count) ...\n\n[diarization] Done — 4 speakers, 9 segments\n\n============================================================\n  Results (9 segments, 19.6s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "faster_whisper|base|asr-only": {
+   "backend": "faster_whisper",
+   "model": "base",
+   "diarized": false,
+   "elapsed": 9.3,
+   "segments": [
+    {
+     "start": 0.66,
+     "end": 6.7,
+     "speaker": null,
+     "text": "Good morning, everyone, and welcome to the weekly sync of the lantern and kettle imaginary bakery guild."
+    },
+    {
+     "start": 7.52,
+     "end": 13.1,
+     "speaker": null,
+     "text": "Morning, captain Marlaid here, the moon of him reached 400 degrees on Tuesday and you record."
+    },
+    {
+     "start": 14.04,
+     "end": 17.96,
+     "speaker": null,
+     "text": "Wonderful, professor Quilette, how are the clown quasants coming along?"
+    },
+    {
+     "start": 19.23,
+     "end": 25.23,
+     "speaker": null,
+     "text": "Slowly, they keep floating off the cooling rack, so we tie each one down with the chorus string."
+    },
+    {
+     "start": 25.23,
+     "end": 31.89,
+     "speaker": null,
+     "text": "The wild earth's peeking, could we order more licorice, we have only 7 meters left."
+    },
+    {
+     "start": 32.67,
+     "end": 36.07,
+     "speaker": null,
+     "text": "Agree, dot, please order 40 meters before Friday."
+    },
+    {
+     "start": 37.24,
+     "end": 43.56,
+     "speaker": null,
+     "text": "One more thing, the pretend inspectors from Puddelifer'd visit next Thursday, so the counters must sparkle."
+    },
+    {
+     "start": 44.48,
+     "end": 47.26,
+     "speaker": null,
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 48.11,
+     "end": 55.91,
+     "speaker": null,
+     "text": "Then the decisions are 14 meters of licorice, clean counters by Wednesday, and quasants stay tied down, thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: faster_whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[faster-whisper] Loading 'base' on cuda (float16) …\n[faster-whisper] Transcribing …\n[faster-whisper] Done — 9 segments (detected language: en, prob=0.98)\n\n============================================================\n  Results (9 segments, 5.4s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "faster_whisper|base|diarized": {
+   "backend": "faster_whisper",
+   "model": "base",
+   "diarized": true,
+   "elapsed": 15.3,
+   "segments": [
+    {
+     "start": 0.66,
+     "end": 6.7,
+     "speaker": "SPEAKER_00",
+     "text": "Good morning, everyone, and welcome to the weekly sync of the lantern and kettle imaginary bakery guild."
+    },
+    {
+     "start": 7.52,
+     "end": 13.1,
+     "speaker": "SPEAKER_02",
+     "text": "Morning, captain Marlaid here, the moon of him reached 400 degrees on Tuesday and you record."
+    },
+    {
+     "start": 14.04,
+     "end": 17.96,
+     "speaker": "SPEAKER_00",
+     "text": "Wonderful, professor Quilette, how are the clown quasants coming along?"
+    },
+    {
+     "start": 19.23,
+     "end": 25.23,
+     "speaker": "SPEAKER_03",
+     "text": "Slowly, they keep floating off the cooling rack, so we tie each one down with the chorus string."
+    },
+    {
+     "start": 25.23,
+     "end": 26.23,
+     "speaker": "SPEAKER_03",
+     "text": "The"
+    },
+    {
+     "start": 26.55,
+     "end": 31.89,
+     "speaker": "SPEAKER_01",
+     "text": "wild earth's peeking, could we order more licorice, we have only 7 meters left."
+    },
+    {
+     "start": 32.67,
+     "end": 36.07,
+     "speaker": "SPEAKER_00",
+     "text": "Agree, dot, please order 40 meters before Friday."
+    },
+    {
+     "start": 37.24,
+     "end": 43.56,
+     "speaker": "SPEAKER_02",
+     "text": "One more thing, the pretend inspectors from Puddelifer'd visit next Thursday, so the counters must sparkle."
+    },
+    {
+     "start": 44.48,
+     "end": 47.26,
+     "speaker": "SPEAKER_03",
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 48.11,
+     "end": 55.91,
+     "speaker": "SPEAKER_00",
+     "text": "Then the decisions are 14 meters of licorice, clean counters by Wednesday, and quasants stay tied down, thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: faster_whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[faster-whisper] Loading 'base' on cuda (float16) …\n[faster-whisper] Transcribing …\n[faster-whisper] Done — 9 segments (detected language: en, prob=0.98)\n\n============================================================\n  Diarization: pyannote (pyannote/speaker-diarization-community-1)\n  Speakers: auto-detect\n============================================================\n\n[diarization] Loading pipeline: pyannote/speaker-diarization-community-1\n[diarization] Processing (auto speaker count) ...\n\n[diarization] Done — 4 speakers, 9 segments\n\n============================================================\n  Results (10 segments, 10.8s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "faster_whisper|distil-large-v3|asr-only": {
+   "backend": "faster_whisper",
+   "model": "distil-large-v3",
+   "diarized": false,
+   "elapsed": 30.4,
+   "segments": [
+    {
+     "start": 0.66,
+     "end": 6.84,
+     "speaker": null,
+     "text": "Good morning, everyone, and welcome to the weekly sink of the Lantern and Kettle Imaginary Bakery Guild."
+    },
+    {
+     "start": 7.46,
+     "end": 13.2,
+     "speaker": null,
+     "text": "Morning, Captain Marmalade here, the moon oven reached 400 degrees on Tuesday, a new record."
+    },
+    {
+     "start": 14.02,
+     "end": 18.24,
+     "speaker": null,
+     "text": "Wonderful, Professor Quibble, how are the cloud quassants coming along?"
+    },
+    {
+     "start": 19.03,
+     "end": 25.23,
+     "speaker": null,
+     "text": "Slowly, they keep floating off the cooling rack, so we tied each one down with licorice string."
+    },
+    {
+     "start": 26.37,
+     "end": 31.63,
+     "speaker": null,
+     "text": "Dot Woblerth speaking, could we order more licorice? We have only seven meters left."
+    },
+    {
+     "start": 32.75,
+     "end": 36.15,
+     "speaker": null,
+     "text": "Agreed, dot, please order 40 meters before Friday."
+    },
+    {
+     "start": 36.98,
+     "end": 43.62,
+     "speaker": null,
+     "text": "One more thing, the pretend inspectors from Puddlyford visit next Thursday, so the counters must sparkle."
+    },
+    {
+     "start": 44.4,
+     "end": 47.26,
+     "speaker": null,
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 48.37,
+     "end": 55.91,
+     "speaker": null,
+     "text": "Then the decisions are 40 meters of lacourse, clean counters by Wednesday, and croissants stay tied down, thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: faster_whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[faster-whisper] Loading 'distil-large-v3' on cuda (float16) …\n[faster-whisper] Transcribing …\n[faster-whisper] Done — 9 segments (detected language: en, prob=1.00)\n\n============================================================\n  Results (9 segments, 23.9s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "faster_whisper|distil-large-v3|diarized": {
+   "backend": "faster_whisper",
+   "model": "distil-large-v3",
+   "diarized": true,
+   "elapsed": 21.7,
+   "segments": [
+    {
+     "start": 0.66,
+     "end": 6.84,
+     "speaker": "SPEAKER_00",
+     "text": "Good morning, everyone, and welcome to the weekly sink of the Lantern and Kettle Imaginary Bakery Guild."
+    },
+    {
+     "start": 7.46,
+     "end": 13.2,
+     "speaker": "SPEAKER_02",
+     "text": "Morning, Captain Marmalade here, the moon oven reached 400 degrees on Tuesday, a new record."
+    },
+    {
+     "start": 14.02,
+     "end": 18.24,
+     "speaker": "SPEAKER_00",
+     "text": "Wonderful, Professor Quibble, how are the cloud quassants coming along?"
+    },
+    {
+     "start": 19.03,
+     "end": 25.23,
+     "speaker": "SPEAKER_03",
+     "text": "Slowly, they keep floating off the cooling rack, so we tied each one down with licorice string."
+    },
+    {
+     "start": 26.37,
+     "end": 31.63,
+     "speaker": "SPEAKER_01",
+     "text": "Dot Woblerth speaking, could we order more licorice? We have only seven meters left."
+    },
+    {
+     "start": 32.75,
+     "end": 36.15,
+     "speaker": "SPEAKER_00",
+     "text": "Agreed, dot, please order 40 meters before Friday."
+    },
+    {
+     "start": 36.98,
+     "end": 43.62,
+     "speaker": "SPEAKER_02",
+     "text": "One more thing, the pretend inspectors from Puddlyford visit next Thursday, so the counters must sparkle."
+    },
+    {
+     "start": 44.4,
+     "end": 47.26,
+     "speaker": "SPEAKER_03",
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 48.37,
+     "end": 55.91,
+     "speaker": "SPEAKER_00",
+     "text": "Then the decisions are 40 meters of lacourse, clean counters by Wednesday, and croissants stay tied down, thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: faster_whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[faster-whisper] Loading 'distil-large-v3' on cuda (float16) …\n[faster-whisper] Transcribing …\n[faster-whisper] Done — 9 segments (detected language: en, prob=1.00)\n\n============================================================\n  Diarization: pyannote (pyannote/speaker-diarization-community-1)\n  Speakers: auto-detect\n============================================================\n\n[diarization] Loading pipeline: pyannote/speaker-diarization-community-1\n[diarization] Processing (auto speaker count) ...\n\n[diarization] Done — 4 speakers, 9 segments\n\n============================================================\n  Results (9 segments, 15.6s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "faster_whisper|large-v3-turbo|asr-only": {
+   "backend": "faster_whisper",
+   "model": "large-v3-turbo",
+   "diarized": false,
+   "elapsed": 17.1,
+   "segments": [
+    {
+     "start": 0.66,
+     "end": 6.72,
+     "speaker": null,
+     "text": "Good morning, everyone, and welcome to the weekly sink of the Lantern and Kettle Imaginary Bakery Guild."
+    },
+    {
+     "start": 7.76,
+     "end": 13.14,
+     "speaker": null,
+     "text": "Morning, Captain Marmalade here. The moon oven reached 400 degrees on Tuesday, a new record."
+    },
+    {
+     "start": 14.16,
+     "end": 17.98,
+     "speaker": null,
+     "text": "Wonderful, Professor Quibble, how are the cloud croissants coming along?"
+    },
+    {
+     "start": 19.27,
+     "end": 25.19,
+     "speaker": null,
+     "text": "Slowly, they keep floating off the cooling rack, so we tied each one down with lycoris string."
+    },
+    {
+     "start": 26.31,
+     "end": 31.79,
+     "speaker": null,
+     "text": "Dot, Wobblerth speaking, could we order more lycoris? We have only 7 meters left."
+    },
+    {
+     "start": 32.85,
+     "end": 36.09,
+     "speaker": null,
+     "text": "Agreed, Dot, please order 40 meters before Friday."
+    },
+    {
+     "start": 37.32,
+     "end": 43.54,
+     "speaker": null,
+     "text": "One more thing, the pretend inspectors from Puddleyford visit next Thursday, so the counters must sparkle."
+    },
+    {
+     "start": 44.34,
+     "end": 47.2,
+     "speaker": null,
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 48.31,
+     "end": 55.93,
+     "speaker": null,
+     "text": "Then the decisions are, 40 meters of lycoris, clean counters by Wednesday, and croissants stay tied down, thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: faster_whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[faster-whisper] Loading 'large-v3-turbo' on cuda (float16) …\n[faster-whisper] Transcribing …\n[faster-whisper] Done — 9 segments (detected language: en, prob=1.00)\n\n============================================================\n  Results (9 segments, 10.5s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "faster_whisper|large-v3-turbo|diarized": {
+   "backend": "faster_whisper",
+   "model": "large-v3-turbo",
+   "diarized": true,
+   "elapsed": 23.9,
+   "segments": [
+    {
+     "start": 0.66,
+     "end": 6.72,
+     "speaker": "SPEAKER_00",
+     "text": "Good morning, everyone, and welcome to the weekly sink of the Lantern and Kettle Imaginary Bakery Guild."
+    },
+    {
+     "start": 7.76,
+     "end": 13.14,
+     "speaker": "SPEAKER_02",
+     "text": "Morning, Captain Marmalade here. The moon oven reached 400 degrees on Tuesday, a new record."
+    },
+    {
+     "start": 14.16,
+     "end": 17.98,
+     "speaker": "SPEAKER_00",
+     "text": "Wonderful, Professor Quibble, how are the cloud croissants coming along?"
+    },
+    {
+     "start": 19.27,
+     "end": 25.19,
+     "speaker": "SPEAKER_03",
+     "text": "Slowly, they keep floating off the cooling rack, so we tied each one down with lycoris string."
+    },
+    {
+     "start": 26.31,
+     "end": 31.79,
+     "speaker": "SPEAKER_01",
+     "text": "Dot, Wobblerth speaking, could we order more lycoris? We have only 7 meters left."
+    },
+    {
+     "start": 32.85,
+     "end": 36.09,
+     "speaker": "SPEAKER_00",
+     "text": "Agreed, Dot, please order 40 meters before Friday."
+    },
+    {
+     "start": 37.32,
+     "end": 43.54,
+     "speaker": "SPEAKER_02",
+     "text": "One more thing, the pretend inspectors from Puddleyford visit next Thursday, so the counters must sparkle."
+    },
+    {
+     "start": 44.34,
+     "end": 47.2,
+     "speaker": "SPEAKER_03",
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 48.31,
+     "end": 55.93,
+     "speaker": "SPEAKER_00",
+     "text": "Then the decisions are, 40 meters of lycoris, clean counters by Wednesday, and croissants stay tied down, thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: faster_whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[faster-whisper] Loading 'large-v3-turbo' on cuda (float16) …\n[faster-whisper] Transcribing …\n[faster-whisper] Done — 9 segments (detected language: en, prob=1.00)\n\n============================================================\n  Diarization: pyannote (pyannote/speaker-diarization-community-1)\n  Speakers: auto-detect\n============================================================\n\n[diarization] Loading pipeline: pyannote/speaker-diarization-community-1\n[diarization] Processing (auto speaker count) ...\n\n[diarization] Done — 4 speakers, 9 segments\n\n============================================================\n  Results (9 segments, 18.8s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "faster_whisper|large-v3|asr-only": {
+   "backend": "faster_whisper",
+   "model": "large-v3",
+   "diarized": false,
+   "elapsed": 48.3,
+   "segments": [
+    {
+     "start": 0.66,
+     "end": 6.6,
+     "speaker": null,
+     "text": "Good morning, everyone, and welcome to the weekly sync of the Lantern and Kettle Imaginary Bakery Guild."
+    },
+    {
+     "start": 7.44,
+     "end": 13.02,
+     "speaker": null,
+     "text": "Morning, Captain Marmalade here. The moon oven reached 400 degrees on Tuesday, on your record."
+    },
+    {
+     "start": 13.92,
+     "end": 17.8,
+     "speaker": null,
+     "text": "Wonderful, Professor Quibble. How are the cloud croissants coming along?"
+    },
+    {
+     "start": 19.07,
+     "end": 25.03,
+     "speaker": null,
+     "text": "Slowly, they keep floating off the cooling rack, so we tied each one down with licorice string."
+    },
+    {
+     "start": 25.03,
+     "end": 31.51,
+     "speaker": null,
+     "text": "Dot, Wobblerth speaking. Could we order more licorice? We have only seven meters left."
+    },
+    {
+     "start": 32.67,
+     "end": 35.91,
+     "speaker": null,
+     "text": "Agreed, Dot. Please order 40 meters before Friday."
+    },
+    {
+     "start": 36.96,
+     "end": 43.46,
+     "speaker": null,
+     "text": "One more thing. The pretend inspectors from Puddleford visit next Thursday, so the counters must sparkle."
+    },
+    {
+     "start": 44.42,
+     "end": 47.04,
+     "speaker": null,
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 47.83,
+     "end": 55.79,
+     "speaker": null,
+     "text": "Then the decisions are 40 meters of licorice, clean counters by Wednesday, and croissants stayed tied down. Thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: faster_whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[faster-whisper] Loading 'large-v3' on cuda (float16) …\n[faster-whisper] Transcribing …\n[faster-whisper] Done — 9 segments (detected language: en, prob=1.00)\n\n============================================================\n  Results (9 segments, 40.2s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "faster_whisper|large-v3|diarized": {
+   "backend": "faster_whisper",
+   "model": "large-v3",
+   "diarized": true,
+   "elapsed": 19.3,
+   "segments": [
+    {
+     "start": 0.66,
+     "end": 6.6,
+     "speaker": "SPEAKER_00",
+     "text": "Good morning, everyone, and welcome to the weekly sync of the Lantern and Kettle Imaginary Bakery Guild."
+    },
+    {
+     "start": 7.44,
+     "end": 13.02,
+     "speaker": "SPEAKER_02",
+     "text": "Morning, Captain Marmalade here. The moon oven reached 400 degrees on Tuesday, on your record."
+    },
+    {
+     "start": 13.92,
+     "end": 17.8,
+     "speaker": "SPEAKER_00",
+     "text": "Wonderful, Professor Quibble. How are the cloud croissants coming along?"
+    },
+    {
+     "start": 19.07,
+     "end": 25.03,
+     "speaker": "SPEAKER_03",
+     "text": "Slowly, they keep floating off the cooling rack, so we tied each one down with licorice string."
+    },
+    {
+     "start": 25.03,
+     "end": 26.23,
+     "speaker": "SPEAKER_03",
+     "text": "Dot,"
+    },
+    {
+     "start": 26.59,
+     "end": 31.51,
+     "speaker": "SPEAKER_01",
+     "text": "Wobblerth speaking. Could we order more licorice? We have only seven meters left."
+    },
+    {
+     "start": 32.67,
+     "end": 35.91,
+     "speaker": "SPEAKER_00",
+     "text": "Agreed, Dot. Please order 40 meters before Friday."
+    },
+    {
+     "start": 36.96,
+     "end": 43.46,
+     "speaker": "SPEAKER_02",
+     "text": "One more thing. The pretend inspectors from Puddleford visit next Thursday, so the counters must sparkle."
+    },
+    {
+     "start": 44.42,
+     "end": 47.04,
+     "speaker": "SPEAKER_03",
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 47.83,
+     "end": 55.79,
+     "speaker": "SPEAKER_00",
+     "text": "Then the decisions are 40 meters of licorice, clean counters by Wednesday, and croissants stayed tied down. Thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: faster_whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[faster-whisper] Loading 'large-v3' on cuda (float16) …\n[faster-whisper] Transcribing …\n[faster-whisper] Done — 9 segments (detected language: en, prob=1.00)\n\n============================================================\n  Diarization: pyannote (pyannote/speaker-diarization-community-1)\n  Speakers: auto-detect\n============================================================\n\n[diarization] Loading pipeline: pyannote/speaker-diarization-community-1\n[diarization] Processing (auto speaker count) ...\n\n[diarization] Done — 4 speakers, 9 segments\n\n============================================================\n  Results (10 segments, 15.2s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "faster_whisper|medium|asr-only": {
+   "backend": "faster_whisper",
+   "model": "medium",
+   "diarized": false,
+   "elapsed": 28.4,
+   "segments": [
+    {
+     "start": 0.66,
+     "end": 6.84,
+     "speaker": null,
+     "text": "Good morning, everyone, and welcome to the Weekly Sync of the Lantern and Kettle Imaginary Bakery Guild."
+    },
+    {
+     "start": 8.34,
+     "end": 13.28,
+     "speaker": null,
+     "text": "Morning, Captain Marmalade here. The moon oven reached 400 degrees on Tuesday. A new record."
+    },
+    {
+     "start": 14.24,
+     "end": 18.34,
+     "speaker": null,
+     "text": "Wonderful, Professor Quibble. How are the cloud croissants coming along?"
+    },
+    {
+     "start": 19.39,
+     "end": 25.41,
+     "speaker": null,
+     "text": "Slowly, they keep floating off the cooling rack, so we tied each one down with licorice string."
+    },
+    {
+     "start": 25.73,
+     "end": 31.97,
+     "speaker": null,
+     "text": "Dot Wobblerth speaking. Could we order more licorice? We have only seven meters left."
+    },
+    {
+     "start": 33.09,
+     "end": 36.19,
+     "speaker": null,
+     "text": "Agreed, Dot. Please order 40 meters before Friday."
+    },
+    {
+     "start": 37.46,
+     "end": 43.72,
+     "speaker": null,
+     "text": "One more thing. The pretend inspectors from Puddleford visit next Thursday, so the counters must sparkle."
+    },
+    {
+     "start": 44.68,
+     "end": 47.4,
+     "speaker": null,
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 48.39,
+     "end": 56.03,
+     "speaker": null,
+     "text": "Then the decisions are 40 meters of licorice, clean counters by Wednesday, and croissants stay tied down. Thank you all."
+    },
+    {
+     "start": 56.03,
+     "end": 56.19,
+     "speaker": null,
+     "text": "Thank you."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: faster_whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[faster-whisper] Loading 'medium' on cuda (float16) …\n[faster-whisper] Transcribing …\n[faster-whisper] Done — 10 segments (detected language: en, prob=1.00)\n\n============================================================\n  Results (10 segments, 24.4s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "faster_whisper|medium|diarized": {
+   "backend": "faster_whisper",
+   "model": "medium",
+   "diarized": true,
+   "elapsed": 19.0,
+   "segments": [
+    {
+     "start": 0.66,
+     "end": 6.84,
+     "speaker": "SPEAKER_00",
+     "text": "Good morning, everyone, and welcome to the Weekly Sync of the Lantern and Kettle Imaginary Bakery Guild."
+    },
+    {
+     "start": 8.34,
+     "end": 13.28,
+     "speaker": "SPEAKER_02",
+     "text": "Morning, Captain Marmalade here. The moon oven reached 400 degrees on Tuesday. A new record."
+    },
+    {
+     "start": 14.24,
+     "end": 18.34,
+     "speaker": "SPEAKER_00",
+     "text": "Wonderful, Professor Quibble. How are the cloud croissants coming along?"
+    },
+    {
+     "start": 19.39,
+     "end": 25.41,
+     "speaker": "SPEAKER_03",
+     "text": "Slowly, they keep floating off the cooling rack, so we tied each one down with licorice string."
+    },
+    {
+     "start": 25.73,
+     "end": 31.97,
+     "speaker": "SPEAKER_01",
+     "text": "Dot Wobblerth speaking. Could we order more licorice? We have only seven meters left."
+    },
+    {
+     "start": 33.09,
+     "end": 36.19,
+     "speaker": "SPEAKER_00",
+     "text": "Agreed, Dot. Please order 40 meters before Friday."
+    },
+    {
+     "start": 37.46,
+     "end": 43.72,
+     "speaker": "SPEAKER_02",
+     "text": "One more thing. The pretend inspectors from Puddleford visit next Thursday, so the counters must sparkle."
+    },
+    {
+     "start": 44.68,
+     "end": 47.4,
+     "speaker": "SPEAKER_03",
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 48.39,
+     "end": 56.03,
+     "speaker": "SPEAKER_00",
+     "text": "Then the decisions are 40 meters of licorice, clean counters by Wednesday, and croissants stay tied down. Thank you all."
+    },
+    {
+     "start": 56.03,
+     "end": 56.19,
+     "speaker": "UNKNOWN",
+     "text": "Thank you."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: faster_whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[faster-whisper] Loading 'medium' on cuda (float16) …\n[faster-whisper] Transcribing …\n[faster-whisper] Done — 10 segments (detected language: en, prob=1.00)\n\n============================================================\n  Diarization: pyannote (pyannote/speaker-diarization-community-1)\n  Speakers: auto-detect\n============================================================\n\n[diarization] Loading pipeline: pyannote/speaker-diarization-community-1\n[diarization] Processing (auto speaker count) ...\n\n[diarization] Done — 4 speakers, 9 segments\n\n============================================================\n  Results (10 segments, 14.2s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "faster_whisper|small|asr-only": {
+   "backend": "faster_whisper",
+   "model": "small",
+   "diarized": false,
+   "elapsed": 17.3,
+   "segments": [
+    {
+     "start": 0.66,
+     "end": 6.7,
+     "speaker": null,
+     "text": "Good morning everyone and welcome to the weekly sync of the lantern and kettle imaginary bakery guild"
+    },
+    {
+     "start": 7.74,
+     "end": 13.1,
+     "speaker": null,
+     "text": "Morning captain marmalade here the moon oven reached 400 degrees on Tuesday a new record"
+    },
+    {
+     "start": 14.22,
+     "end": 18.02,
+     "speaker": null,
+     "text": "Wonderful professor quibble. How are the cloud croissants coming along?"
+    },
+    {
+     "start": 19.19,
+     "end": 25.23,
+     "speaker": null,
+     "text": "Slowly they keep floating off the cooling rack. So we tied each one down with licorice string"
+    },
+    {
+     "start": 26.07,
+     "end": 31.79,
+     "speaker": null,
+     "text": "That wobble earth speaking could we order more licorice? We have only seven meters left"
+    },
+    {
+     "start": 32.75,
+     "end": 36.09,
+     "speaker": null,
+     "text": "Agree dot please order 40 methods before Friday"
+    },
+    {
+     "start": 37.06,
+     "end": 43.58,
+     "speaker": null,
+     "text": "One more thing the pretend inspectors from puddle effort visit next Thursday. So the counters must sparkle"
+    },
+    {
+     "start": 43.58,
+     "end": 47.18,
+     "speaker": null,
+     "text": "I will polish the counters on Wednesday evening"
+    },
+    {
+     "start": 47.99,
+     "end": 55.01,
+     "speaker": null,
+     "text": "Then the decisions are 40 methods of licorice clean counters by Wednesday and croissants stay tied down"
+    },
+    {
+     "start": 55.01,
+     "end": 55.89,
+     "speaker": null,
+     "text": "Thank you all"
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: faster_whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[faster-whisper] Loading 'small' on cuda (float16) …\n[faster-whisper] Transcribing …\n[faster-whisper] Done — 10 segments (detected language: en, prob=0.99)\n\n============================================================\n  Results (10 segments, 13.2s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "faster_whisper|small|diarized": {
+   "backend": "faster_whisper",
+   "model": "small",
+   "diarized": true,
+   "elapsed": 19.1,
+   "segments": [
+    {
+     "start": 0.66,
+     "end": 6.7,
+     "speaker": "SPEAKER_00",
+     "text": "Good morning everyone and welcome to the weekly sync of the lantern and kettle imaginary bakery guild"
+    },
+    {
+     "start": 7.74,
+     "end": 13.1,
+     "speaker": "SPEAKER_02",
+     "text": "Morning captain marmalade here the moon oven reached 400 degrees on Tuesday a new record"
+    },
+    {
+     "start": 14.22,
+     "end": 18.02,
+     "speaker": "SPEAKER_00",
+     "text": "Wonderful professor quibble. How are the cloud croissants coming along?"
+    },
+    {
+     "start": 19.19,
+     "end": 25.23,
+     "speaker": "SPEAKER_03",
+     "text": "Slowly they keep floating off the cooling rack. So we tied each one down with licorice string"
+    },
+    {
+     "start": 26.07,
+     "end": 31.79,
+     "speaker": "SPEAKER_01",
+     "text": "That wobble earth speaking could we order more licorice? We have only seven meters left"
+    },
+    {
+     "start": 32.75,
+     "end": 36.09,
+     "speaker": "SPEAKER_00",
+     "text": "Agree dot please order 40 methods before Friday"
+    },
+    {
+     "start": 37.06,
+     "end": 43.58,
+     "speaker": "SPEAKER_02",
+     "text": "One more thing the pretend inspectors from puddle effort visit next Thursday. So the counters must sparkle"
+    },
+    {
+     "start": 43.58,
+     "end": 44.7,
+     "speaker": "SPEAKER_02",
+     "text": "I"
+    },
+    {
+     "start": 44.82,
+     "end": 47.18,
+     "speaker": "SPEAKER_03",
+     "text": "will polish the counters on Wednesday evening"
+    },
+    {
+     "start": 47.99,
+     "end": 55.01,
+     "speaker": "SPEAKER_00",
+     "text": "Then the decisions are 40 methods of licorice clean counters by Wednesday and croissants stay tied down"
+    },
+    {
+     "start": 55.01,
+     "end": 55.89,
+     "speaker": "SPEAKER_00",
+     "text": "Thank you all"
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: faster_whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[faster-whisper] Loading 'small' on cuda (float16) …\n[faster-whisper] Transcribing …\n[faster-whisper] Done — 10 segments (detected language: en, prob=0.99)\n\n============================================================\n  Diarization: pyannote (pyannote/speaker-diarization-community-1)\n  Speakers: auto-detect\n============================================================\n\n[diarization] Loading pipeline: pyannote/speaker-diarization-community-1\n[diarization] Processing (auto speaker count) ...\n\n[diarization] Done — 4 speakers, 9 segments\n\n============================================================\n  Results (11 segments, 14.0s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "faster_whisper|tiny|asr-only": {
+   "backend": "faster_whisper",
+   "model": "tiny",
+   "diarized": false,
+   "elapsed": 9.6,
+   "segments": [
+    {
+     "start": 0.66,
+     "end": 5.88,
+     "speaker": null,
+     "text": "Good morning, everyone, and welcome to the weekly Sync of the Lantern and Kettle imaginary"
+    },
+    {
+     "start": 5.88,
+     "end": 7.16,
+     "speaker": null,
+     "text": "bakery guild."
+    },
+    {
+     "start": 8.16,
+     "end": 12.9,
+     "speaker": null,
+     "text": "Morning, cat and Marlaid here, the moon often reached 400 degrees on Tuesday and you"
+    },
+    {
+     "start": 12.9,
+     "end": 13.24,
+     "speaker": null,
+     "text": "record."
+    },
+    {
+     "start": 14.36,
+     "end": 18.3,
+     "speaker": null,
+     "text": "Wonderful, Professor Quiddell, Calar, the Cloud Quasants coming along."
+    },
+    {
+     "start": 19.47,
+     "end": 24.85,
+     "speaker": null,
+     "text": "Slowly, they keep floating off the cooling rack, so we tie each one down with the chorus"
+    },
+    {
+     "start": 24.85,
+     "end": 25.45,
+     "speaker": null,
+     "text": "string."
+    },
+    {
+     "start": 25.77,
+     "end": 32.15,
+     "speaker": null,
+     "text": "The wobblers peaking, could we order morally chorus, we have only seven minutes left."
+    },
+    {
+     "start": 33.17,
+     "end": 36.21,
+     "speaker": null,
+     "text": "Agreed, dot, please order 14 at the 4th Friday."
+    },
+    {
+     "start": 37.5,
+     "end": 42.46,
+     "speaker": null,
+     "text": "One more thing, the pretending specters from Puddle III visit next Thursday, so the"
+    },
+    {
+     "start": 42.46,
+     "end": 43.72,
+     "speaker": null,
+     "text": "counters must sparkle."
+    },
+    {
+     "start": 44.7,
+     "end": 47.4,
+     "speaker": null,
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 48.41,
+     "end": 53.43,
+     "speaker": null,
+     "text": "Then the decisions are, 14 matters of licorice, clean counters by Wednesday, and"
+    },
+    {
+     "start": 53.43,
+     "end": 55.17,
+     "speaker": null,
+     "text": "the class wants to stay tied down."
+    },
+    {
+     "start": 55.39,
+     "end": 56.21,
+     "speaker": null,
+     "text": "Thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: faster_whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[faster-whisper] Loading 'tiny' on cuda (float16) …\n[faster-whisper] Transcribing …\n[faster-whisper] Done — 15 segments (detected language: en, prob=0.99)\n\n============================================================\n  Results (15 segments, 5.1s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "faster_whisper|tiny|diarized": {
+   "backend": "faster_whisper",
+   "model": "tiny",
+   "diarized": true,
+   "elapsed": 18.2,
+   "segments": [
+    {
+     "start": 0.66,
+     "end": 5.88,
+     "speaker": "SPEAKER_00",
+     "text": "Good morning, everyone, and welcome to the weekly Sync of the Lantern and Kettle imaginary"
+    },
+    {
+     "start": 5.88,
+     "end": 7.16,
+     "speaker": "SPEAKER_00",
+     "text": "bakery guild."
+    },
+    {
+     "start": 8.16,
+     "end": 12.9,
+     "speaker": "SPEAKER_02",
+     "text": "Morning, cat and Marlaid here, the moon often reached 400 degrees on Tuesday and you"
+    },
+    {
+     "start": 12.9,
+     "end": 13.24,
+     "speaker": "SPEAKER_02",
+     "text": "record."
+    },
+    {
+     "start": 14.36,
+     "end": 18.3,
+     "speaker": "SPEAKER_00",
+     "text": "Wonderful, Professor Quiddell, Calar, the Cloud Quasants coming along."
+    },
+    {
+     "start": 19.47,
+     "end": 24.85,
+     "speaker": "SPEAKER_03",
+     "text": "Slowly, they keep floating off the cooling rack, so we tie each one down with the chorus"
+    },
+    {
+     "start": 24.85,
+     "end": 25.45,
+     "speaker": "SPEAKER_03",
+     "text": "string."
+    },
+    {
+     "start": 25.77,
+     "end": 32.15,
+     "speaker": "SPEAKER_01",
+     "text": "The wobblers peaking, could we order morally chorus, we have only seven minutes left."
+    },
+    {
+     "start": 33.17,
+     "end": 36.21,
+     "speaker": "SPEAKER_00",
+     "text": "Agreed, dot, please order 14 at the 4th Friday."
+    },
+    {
+     "start": 37.5,
+     "end": 42.46,
+     "speaker": "SPEAKER_02",
+     "text": "One more thing, the pretending specters from Puddle III visit next Thursday, so the"
+    },
+    {
+     "start": 42.46,
+     "end": 43.72,
+     "speaker": "SPEAKER_02",
+     "text": "counters must sparkle."
+    },
+    {
+     "start": 44.7,
+     "end": 47.4,
+     "speaker": "SPEAKER_03",
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 48.41,
+     "end": 53.43,
+     "speaker": "SPEAKER_00",
+     "text": "Then the decisions are, 14 matters of licorice, clean counters by Wednesday, and"
+    },
+    {
+     "start": 53.43,
+     "end": 55.17,
+     "speaker": "SPEAKER_00",
+     "text": "the class wants to stay tied down."
+    },
+    {
+     "start": 55.39,
+     "end": 56.21,
+     "speaker": "SPEAKER_00",
+     "text": "Thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: faster_whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[faster-whisper] Loading 'tiny' on cuda (float16) …\n[faster-whisper] Transcribing …\n[faster-whisper] Done — 15 segments (detected language: en, prob=0.99)\n\n============================================================\n  Diarization: pyannote (pyannote/speaker-diarization-community-1)\n  Speakers: auto-detect\n============================================================\n\n[diarization] Loading pipeline: pyannote/speaker-diarization-community-1\n[diarization] Processing (auto speaker count) ...\n\n[diarization] Done — 4 speakers, 9 segments\n\n============================================================\n  Results (15 segments, 13.8s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "granite|ibm-granite/granite-speech-4.1-2b-plus|asr-only": {
+   "backend": "granite",
+   "model": "ibm-granite/granite-speech-4.1-2b-plus",
+   "diarized": false,
+   "elapsed": 98.6,
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 30.0,
+     "speaker": null,
+     "text": "good morning everyone and welcome to the weekly sink of the lantern and kettle imaginary bakery guild.  morning. captain marmalade here. the moon oven reached 400 degrees on tuesday. a new record.  wonderful. professor quibble, how are the cloud croissants coming along?  slowly, they keep floating off the cooling rack. so we tied each one down with licorice string.  wobbler's speaking. could we order more licorice?"
+    },
+    {
+     "start": 30.0,
+     "end": 58.432,
+     "speaker": null,
+     "text": "have only seven minutes left. agree, dot, please order 40 nets for friday. 1 more thing, the pretend inspectors from podlefer visit next thursday, so the counters must sparkle. i will polish the counters on wednesday evening. 2 then the decisions are made, 40 nets of licorice, clean counters by wednesday, and croissants stay tied down, thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: granite\n  Audio: fictional_meeting.wav\n============================================================\n\n[granite] Loading ibm-granite/granite-speech-4.1-2b-plus …\n\n[granite] Transcribing in 30-second chunks (2 chunks total) …\n[granite] chunk 1/2  (   0.0s –   30.0s)   66 words\n[granite] chunk 2/2  (  30.0s –   58.4s)   59 words\n[granite] Done — 2 segments\n\n============================================================\n  Results (2 segments, 86.7s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "granite|ibm-granite/granite-speech-4.1-2b-plus|diarized": {
+   "backend": "granite",
+   "model": "ibm-granite/granite-speech-4.1-2b-plus",
+   "diarized": true,
+   "elapsed": 111.5,
+   "segments": [
+    {
+     "start": 1.01,
+     "end": 6.798,
+     "speaker": "SPEAKER_00",
+     "text": "good morning everyone and welcome to the weekly sink of the lantern and kettle imaginary"
+    },
+    {
+     "start": 7.827,
+     "end": 13.21,
+     "speaker": "SPEAKER_02",
+     "text": "bakery guild. morning. captain marmalade here. the moon oven reached 400 degrees on tuesday. a"
+    },
+    {
+     "start": 14.189,
+     "end": 18.34,
+     "speaker": "SPEAKER_00",
+     "text": "new record. wonderful. professor quibble, how are the cloud croissants coming"
+    },
+    {
+     "start": 19.319,
+     "end": 25.293,
+     "speaker": "SPEAKER_03",
+     "text": "along? slowly, they keep floating off the cooling rack. so we tied each one down with"
+    },
+    {
+     "start": 26.423,
+     "end": 30.0,
+     "speaker": "SPEAKER_01",
+     "text": "licorice string. wobbler's speaking. could we order more licorice?"
+    },
+    {
+     "start": 30.0,
+     "end": 31.722,
+     "speaker": "SPEAKER_01",
+     "text": "have only seven minutes left."
+    },
+    {
+     "start": 32.87,
+     "end": 36.245,
+     "speaker": "SPEAKER_00",
+     "text": "agree, dot, please order 40 nets for friday. 1"
+    },
+    {
+     "start": 37.409,
+     "end": 43.771,
+     "speaker": "SPEAKER_02",
+     "text": "more thing, the pretend inspectors from podlefer visit next thursday, so the counters must sparkle. i will"
+    },
+    {
+     "start": 44.682,
+     "end": 47.281,
+     "speaker": "SPEAKER_03",
+     "text": "polish the counters on wednesday evening. 2"
+    },
+    {
+     "start": 48.361,
+     "end": 55.972,
+     "speaker": "SPEAKER_00",
+     "text": "then the decisions are made, 40 nets of licorice, clean counters by wednesday, and croissants stay tied down, thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: granite\n  Audio: fictional_meeting.wav\n============================================================\n\n[granite] Loading ibm-granite/granite-speech-4.1-2b-plus …\n\n[granite] Transcribing in 30-second chunks (2 chunks total) …\n[granite] chunk 1/2  (   0.0s –   30.0s)   66 words\n[granite] chunk 2/2  (  30.0s –   58.4s)   59 words\n[granite] Done — 2 segments\n\n============================================================\n  Diarization: pyannote (pyannote/speaker-diarization-community-1)\n  Speakers: auto-detect\n============================================================\n\n[diarization] Loading pipeline: pyannote/speaker-diarization-community-1\n[diarization] Processing (auto speaker count) ...\n\n[diarization] Done — 4 speakers, 9 segments\n\n============================================================\n  Results (10 segments, 95.4s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "moonshine|UsefulSensors/moonshine-base|asr-only": {
+   "backend": "moonshine",
+   "model": "UsefulSensors/moonshine-base",
+   "diarized": false,
+   "elapsed": 24.8,
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 30.0,
+     "speaker": null,
+     "text": "Good morning, everyone, and welcome to the weekly sync of the Lantern and Kettle Imaginary Bakery Guild. Morning, Captain Marmalade here, the moon of Enriched 400 degrees on Tuesday, and you record. Wonderful, Professor Quigill, how are the cloud croissants coming along? Slowly, they keep floating off the cooling rack, so we tie each one down with licorice string. The wobbler's peaking, could we order Morley chorus?"
+    },
+    {
+     "start": 30.0,
+     "end": 58.432,
+     "speaker": null,
+     "text": "I have only seven meters left. Agreed.Please order 40 meters before Friday. One more thing: the pretend inspectors from public are visit next Thursday, so the counters must sparkle. I will polish the counters on Wednesday evening. Then the decisions are: 40 meters of liquorice, clean counters by Wednesday, and quasants stayed tied down. Thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: moonshine\n  Audio: fictional_meeting.wav\n============================================================\n\n[moonshine] Loading UsefulSensors/moonshine-base on cuda (torch.float16) ...\n\n[moonshine] Transcribing in 30-second chunks (2 chunks total) …\n[moonshine] chunk 1/2  (   0.0s –   30.0s)   67 words\n[moonshine] chunk 2/2  (  30.0s –   58.4s)   57 words\n[moonshine] Done — 2 segments\n\n============================================================\n  Results (2 segments, 19.1s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "moonshine|UsefulSensors/moonshine-base|diarized": {
+   "backend": "moonshine",
+   "model": "UsefulSensors/moonshine-base",
+   "diarized": true,
+   "elapsed": 22.3,
+   "segments": [
+    {
+     "start": 1.01,
+     "end": 6.798,
+     "speaker": "SPEAKER_00",
+     "text": "Good morning, everyone, and welcome to the weekly sync of the Lantern and Kettle Imaginary Bakery"
+    },
+    {
+     "start": 7.827,
+     "end": 13.21,
+     "speaker": "SPEAKER_02",
+     "text": "Guild. Morning, Captain Marmalade here, the moon of Enriched 400 degrees on Tuesday, and"
+    },
+    {
+     "start": 14.189,
+     "end": 18.34,
+     "speaker": "SPEAKER_00",
+     "text": "you record. Wonderful, Professor Quigill, how are the cloud croissants coming"
+    },
+    {
+     "start": 19.319,
+     "end": 25.293,
+     "speaker": "SPEAKER_03",
+     "text": "along? Slowly, they keep floating off the cooling rack, so we tie each one down with"
+    },
+    {
+     "start": 26.423,
+     "end": 30.0,
+     "speaker": "SPEAKER_01",
+     "text": "licorice string. The wobbler's peaking, could we order Morley chorus?"
+    },
+    {
+     "start": 30.0,
+     "end": 31.722,
+     "speaker": "SPEAKER_01",
+     "text": "I have only seven meters"
+    },
+    {
+     "start": 32.87,
+     "end": 36.245,
+     "speaker": "SPEAKER_00",
+     "text": "left. Agreed.Please order 40 meters before Friday. One"
+    },
+    {
+     "start": 37.409,
+     "end": 43.771,
+     "speaker": "SPEAKER_02",
+     "text": "more thing: the pretend inspectors from public are visit next Thursday, so the counters must sparkle. I"
+    },
+    {
+     "start": 44.682,
+     "end": 47.281,
+     "speaker": "SPEAKER_03",
+     "text": "will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 48.361,
+     "end": 55.972,
+     "speaker": "SPEAKER_00",
+     "text": "Then the decisions are: 40 meters of liquorice, clean counters by Wednesday, and quasants stayed tied down. Thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: moonshine\n  Audio: fictional_meeting.wav\n============================================================\n\n[moonshine] Loading UsefulSensors/moonshine-base on cuda (torch.float16) ...\n\n[moonshine] Transcribing in 30-second chunks (2 chunks total) …\n[moonshine] chunk 1/2  (   0.0s –   30.0s)   67 words\n[moonshine] chunk 2/2  (  30.0s –   58.4s)   57 words\n[moonshine] Done — 2 segments\n\n============================================================\n  Diarization: pyannote (pyannote/speaker-diarization-community-1)\n  Speakers: auto-detect\n============================================================\n\n[diarization] Loading pipeline: pyannote/speaker-diarization-community-1\n[diarization] Processing (auto speaker count) ...\n\n[diarization] Done — 4 speakers, 9 segments\n\n============================================================\n  Results (10 segments, 16.0s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "moonshine|UsefulSensors/moonshine-tiny|asr-only": {
+   "backend": "moonshine",
+   "model": "UsefulSensors/moonshine-tiny",
+   "diarized": false,
+   "elapsed": 12.4,
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 30.0,
+     "speaker": null,
+     "text": "Good morning, everyone, and welcome to the weekly sync of the lantern and kettle imaginary bakery dude. Morning, Captain Marmalade here, the moon of enriched 400 degrees on Tuesday, and you record. Wonderful, Professor Quinn will counter the cloud plus ons coming along. Slowly, they keep floating off the cooling red, so each eye deaches one down with liquor is string. The Boblards peaking, could we order Morley chorus, we"
+    },
+    {
+     "start": 30.0,
+     "end": 58.432,
+     "speaker": null,
+     "text": "Have only seven letters left. Agree.Please order 40 method before Friday. One more thing: The pre-tamed inspectors from public heard visit next Thursday, so the counters must sparkle. I will polish the counters on Wednesday evening. Then the decisions are: 14 members of Lecorce, clean counters by Wednesday, and Qasons State hide down, thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: moonshine\n  Audio: fictional_meeting.wav\n============================================================\n\n[moonshine] Loading UsefulSensors/moonshine-tiny on cuda (torch.float16) ...\n\n[moonshine] Transcribing in 30-second chunks (2 chunks total) …\n[moonshine] chunk 1/2  (   0.0s –   30.0s)   70 words\n[moonshine] chunk 2/2  (  30.0s –   58.4s)   56 words\n[moonshine] Done — 2 segments\n\n============================================================\n  Results (2 segments, 8.1s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "moonshine|UsefulSensors/moonshine-tiny|diarized": {
+   "backend": "moonshine",
+   "model": "UsefulSensors/moonshine-tiny",
+   "diarized": true,
+   "elapsed": 17.8,
+   "segments": [
+    {
+     "start": 1.01,
+     "end": 6.798,
+     "speaker": "SPEAKER_00",
+     "text": "Good morning, everyone, and welcome to the weekly sync of the lantern and kettle imaginary bakery"
+    },
+    {
+     "start": 7.827,
+     "end": 13.21,
+     "speaker": "SPEAKER_02",
+     "text": "dude. Morning, Captain Marmalade here, the moon of enriched 400 degrees on Tuesday, and you"
+    },
+    {
+     "start": 14.189,
+     "end": 18.34,
+     "speaker": "SPEAKER_00",
+     "text": "record. Wonderful, Professor Quinn will counter the cloud plus ons coming along."
+    },
+    {
+     "start": 19.319,
+     "end": 25.293,
+     "speaker": "SPEAKER_03",
+     "text": "Slowly, they keep floating off the cooling red, so each eye deaches one down with liquor is"
+    },
+    {
+     "start": 26.423,
+     "end": 30.0,
+     "speaker": "SPEAKER_01",
+     "text": "string. The Boblards peaking, could we order Morley chorus, we"
+    },
+    {
+     "start": 30.0,
+     "end": 31.722,
+     "speaker": "SPEAKER_01",
+     "text": "Have only seven letters"
+    },
+    {
+     "start": 32.87,
+     "end": 36.245,
+     "speaker": "SPEAKER_00",
+     "text": "left. Agree.Please order 40 method before Friday. One more"
+    },
+    {
+     "start": 37.409,
+     "end": 43.771,
+     "speaker": "SPEAKER_02",
+     "text": "thing: The pre-tamed inspectors from public heard visit next Thursday, so the counters must sparkle. I will"
+    },
+    {
+     "start": 44.682,
+     "end": 47.281,
+     "speaker": "SPEAKER_03",
+     "text": "polish the counters on Wednesday evening."
+    },
+    {
+     "start": 48.361,
+     "end": 55.972,
+     "speaker": "SPEAKER_00",
+     "text": "Then the decisions are: 14 members of Lecorce, clean counters by Wednesday, and Qasons State hide down, thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: moonshine\n  Audio: fictional_meeting.wav\n============================================================\n\n[moonshine] Loading UsefulSensors/moonshine-tiny on cuda (torch.float16) ...\n\n[moonshine] Transcribing in 30-second chunks (2 chunks total) …\n[moonshine] chunk 1/2  (   0.0s –   30.0s)   70 words\n[moonshine] chunk 2/2  (  30.0s –   58.4s)   56 words\n[moonshine] Done — 2 segments\n\n============================================================\n  Diarization: pyannote (pyannote/speaker-diarization-community-1)\n  Speakers: auto-detect\n============================================================\n\n[diarization] Loading pipeline: pyannote/speaker-diarization-community-1\n[diarization] Processing (auto speaker count) ...\n\n[diarization] Done — 4 speakers, 9 segments\n\n============================================================\n  Results (10 segments, 13.0s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "parakeet|-|asr-only": {
+   "backend": "parakeet",
+   "model": null,
+   "diarized": false,
+   "elapsed": 15.1,
+   "segments": [
+    {
+     "start": 0.72,
+     "end": 13.6,
+     "speaker": null,
+     "text": "Good morning, everyone, and welcome to the weekly sink of the Lantern and Kettle Imaginary Bakery Guild. Morning, Captain Marmalade here, the moon oven reached 400 degrees on Tuesday, a new record."
+    },
+    {
+     "start": 14.0,
+     "end": 25.6,
+     "speaker": null,
+     "text": "Wonderful, Professor Quibble, how are the cloud croissants coming along? Slowly, they keep floating off the cooling rack, so we tied each one down with liquorus string."
+    },
+    {
+     "start": 26.345,
+     "end": 36.745,
+     "speaker": null,
+     "text": ".Wobbler speaking, could we order more Licorus? We have only 7 meters left. Agreed. Please order 40 meters before Friday."
+    },
+    {
+     "start": 37.144999999999996,
+     "end": 47.545,
+     "speaker": null,
+     "text": "One more thing, the pretend inspectors from Puddleford visit next Thursday, so the counters must sparkle. I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 48.07,
+     "end": 55.99,
+     "speaker": null,
+     "text": "Then the decisions are, 40 members of the course, clean counters by Wednesday, and croissants stay tied down, thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: parakeet\n  Audio: fictional_meeting.wav\n============================================================\n\n[parakeet] Loading nvidia/parakeet-tdt-0.6b-v3 on cuda ...\n\n[parakeet] Transcribing 3 pieces cut at pauses ...\n[parakeet] Done — 5 segments, 124 words\n\n============================================================\n  Results (5 segments, 11.4s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "parakeet|-|diarized": {
+   "backend": "parakeet",
+   "model": null,
+   "diarized": true,
+   "elapsed": 20.7,
+   "segments": [
+    {
+     "start": 0.72,
+     "end": 7.2,
+     "speaker": "SPEAKER_00",
+     "text": "Good morning, everyone, and welcome to the weekly sink of the Lantern and Kettle Imaginary Bakery Guild."
+    },
+    {
+     "start": 7.68,
+     "end": 13.6,
+     "speaker": "SPEAKER_02",
+     "text": "Morning, Captain Marmalade here, the moon oven reached 400 degrees on Tuesday, a new record."
+    },
+    {
+     "start": 14.0,
+     "end": 18.64,
+     "speaker": "SPEAKER_00",
+     "text": "Wonderful, Professor Quibble, how are the cloud croissants coming along?"
+    },
+    {
+     "start": 19.2,
+     "end": 25.6,
+     "speaker": "SPEAKER_03",
+     "text": "Slowly, they keep floating off the cooling rack, so we tied each one down with liquorus string."
+    },
+    {
+     "start": 26.345,
+     "end": 32.345,
+     "speaker": "SPEAKER_01",
+     "text": ".Wobbler speaking, could we order more Licorus? We have only 7 meters left."
+    },
+    {
+     "start": 32.745,
+     "end": 36.745,
+     "speaker": "SPEAKER_00",
+     "text": "Agreed. Please order 40 meters before Friday."
+    },
+    {
+     "start": 37.145,
+     "end": 44.185,
+     "speaker": "SPEAKER_02",
+     "text": "One more thing, the pretend inspectors from Puddleford visit next Thursday, so the counters must sparkle."
+    },
+    {
+     "start": 44.505,
+     "end": 47.545,
+     "speaker": "SPEAKER_03",
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 48.07,
+     "end": 55.99,
+     "speaker": "SPEAKER_00",
+     "text": "Then the decisions are, 40 members of the course, clean counters by Wednesday, and croissants stay tied down, thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: parakeet\n  Audio: fictional_meeting.wav\n============================================================\n\n[parakeet] Loading nvidia/parakeet-tdt-0.6b-v3 on cuda ...\n\n[parakeet] Transcribing 3 pieces cut at pauses ...\n[parakeet] Done — 5 segments, 124 words\n\n============================================================\n  Diarization: pyannote (pyannote/speaker-diarization-community-1)\n  Speakers: auto-detect\n============================================================\n\n[diarization] Loading pipeline: pyannote/speaker-diarization-community-1\n[diarization] Processing (auto speaker count) ...\n\n[diarization] Done — 4 speakers, 9 segments\n\n============================================================\n  Results (9 segments, 15.5s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "whisper|base|asr-only": {
+   "backend": "whisper",
+   "model": "base",
+   "diarized": false,
+   "elapsed": 8.2,
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 5.74,
+     "speaker": null,
+     "text": "Good morning, everyone, and welcome to the weekly sink of the lantern and kettle imaginary"
+    },
+    {
+     "start": 5.74,
+     "end": 6.68,
+     "speaker": null,
+     "text": "bakery guild."
+    },
+    {
+     "start": 7.52,
+     "end": 13.16,
+     "speaker": null,
+     "text": "Morning, captain Marlaid here, the moon of Enreached 400 degrees on Tuesday, and your record."
+    },
+    {
+     "start": 13.879999999999999,
+     "end": 17.96,
+     "speaker": null,
+     "text": "Wonderful, Professor Quilil, how are the clouds wussons coming along?"
+    },
+    {
+     "start": 19.16,
+     "end": 24.76,
+     "speaker": null,
+     "text": "Slowly, they keep floating off the cooling rack, so we tie each one down with La Corrice"
+    },
+    {
+     "start": 24.76,
+     "end": 25.22,
+     "speaker": null,
+     "text": "string."
+    },
+    {
+     "start": 26.06,
+     "end": 31.88,
+     "speaker": null,
+     "text": "Don't wobble Earth's peaking, could we order more La Corrice, we have only 7 meters left."
+    },
+    {
+     "start": 32.84,
+     "end": 36.08,
+     "speaker": null,
+     "text": "Agreed, dot, please order 14m before Friday."
+    },
+    {
+     "start": 37.24,
+     "end": 42.68,
+     "speaker": null,
+     "text": "One more thing, the pretend inspectors from Puddleifer visit next Thursday, so the counters"
+    },
+    {
+     "start": 42.68,
+     "end": 43.58,
+     "speaker": null,
+     "text": "must sparkle."
+    },
+    {
+     "start": 44.4,
+     "end": 47.28,
+     "speaker": null,
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 48.08,
+     "end": 53.84,
+     "speaker": null,
+     "text": "Then the decisions are 14m of La Corrice, clean counters by Wednesday, and Quasons"
+    },
+    {
+     "start": 53.84,
+     "end": 55.94,
+     "speaker": null,
+     "text": "stay tied down, thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[whisper] Loading model 'base' ...\n\n[whisper] Transcribing ...\n\n[whisper] Done — 13 segments\n\n============================================================\n  Results (13 segments, 5.8s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "whisper|base|diarized": {
+   "backend": "whisper",
+   "model": "base",
+   "diarized": true,
+   "elapsed": 13.8,
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 5.74,
+     "speaker": "SPEAKER_00",
+     "text": "Good morning, everyone, and welcome to the weekly sink of the lantern and kettle imaginary"
+    },
+    {
+     "start": 5.74,
+     "end": 6.68,
+     "speaker": "SPEAKER_00",
+     "text": "bakery guild."
+    },
+    {
+     "start": 7.52,
+     "end": 13.16,
+     "speaker": "SPEAKER_02",
+     "text": "Morning, captain Marlaid here, the moon of Enreached 400 degrees on Tuesday, and your record."
+    },
+    {
+     "start": 13.879999999999999,
+     "end": 17.96,
+     "speaker": "SPEAKER_00",
+     "text": "Wonderful, Professor Quilil, how are the clouds wussons coming along?"
+    },
+    {
+     "start": 19.16,
+     "end": 24.76,
+     "speaker": "SPEAKER_03",
+     "text": "Slowly, they keep floating off the cooling rack, so we tie each one down with La Corrice"
+    },
+    {
+     "start": 24.76,
+     "end": 25.22,
+     "speaker": "SPEAKER_03",
+     "text": "string."
+    },
+    {
+     "start": 26.06,
+     "end": 31.88,
+     "speaker": "SPEAKER_01",
+     "text": "Don't wobble Earth's peaking, could we order more La Corrice, we have only 7 meters left."
+    },
+    {
+     "start": 32.84,
+     "end": 36.08,
+     "speaker": "SPEAKER_00",
+     "text": "Agreed, dot, please order 14m before Friday."
+    },
+    {
+     "start": 37.24,
+     "end": 42.68,
+     "speaker": "SPEAKER_02",
+     "text": "One more thing, the pretend inspectors from Puddleifer visit next Thursday, so the counters"
+    },
+    {
+     "start": 42.68,
+     "end": 43.58,
+     "speaker": "SPEAKER_02",
+     "text": "must sparkle."
+    },
+    {
+     "start": 44.4,
+     "end": 47.28,
+     "speaker": "SPEAKER_03",
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 48.08,
+     "end": 53.84,
+     "speaker": "SPEAKER_00",
+     "text": "Then the decisions are 14m of La Corrice, clean counters by Wednesday, and Quasons"
+    },
+    {
+     "start": 53.84,
+     "end": 55.94,
+     "speaker": "SPEAKER_00",
+     "text": "stay tied down, thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[whisper] Loading model 'base' ...\n[whisper] Transcribing ...\n\n[whisper] Done — 13 segments\n\n============================================================\n  Diarization: pyannote (pyannote/speaker-diarization-community-1)\n  Speakers: auto-detect\n============================================================\n\n[diarization] Loading pipeline: pyannote/speaker-diarization-community-1\n[diarization] Processing (auto speaker count) ...\n\n[diarization] Done — 4 speakers, 9 segments\n\n============================================================\n  Results (13 segments, 10.5s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "whisper|large|asr-only": {
+   "backend": "whisper",
+   "model": "large",
+   "diarized": false,
+   "elapsed": 53.0,
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 6.62,
+     "speaker": null,
+     "text": "Good morning, everyone, and welcome to the weekly sync of the Lantern and Kettle Imaginary Bakery Guild."
+    },
+    {
+     "start": 7.460000000000002,
+     "end": 13.02,
+     "speaker": null,
+     "text": "Morning, Captain Marmalade here. The moon oven reached 400 degrees on Tuesday, and your record?"
+    },
+    {
+     "start": 13.920000000000002,
+     "end": 17.8,
+     "speaker": null,
+     "text": "Wonderful, Professor Quibble. How are the cloud croissants coming along?"
+    },
+    {
+     "start": 19.060000000000002,
+     "end": 25.04,
+     "speaker": null,
+     "text": "Slowly, they keep floating off the cooling rack, so we tied each one down with licorice string."
+    },
+    {
+     "start": 25.88,
+     "end": 31.5,
+     "speaker": null,
+     "text": "Dot Wobblerth speaking. Could we order more licorice? We have only seven meters left."
+    },
+    {
+     "start": 32.660000000000004,
+     "end": 35.92,
+     "speaker": null,
+     "text": "Agreed, Dot. Please order 40 meters before Friday."
+    },
+    {
+     "start": 37.44,
+     "end": 43.44,
+     "speaker": null,
+     "text": "One more thing. The pretend inspectors from Puddleford visit next Thursday, so the counters must sparkle."
+    },
+    {
+     "start": 44.599999999999994,
+     "end": 47.06,
+     "speaker": null,
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 47.82,
+     "end": 54.82,
+     "speaker": null,
+     "text": "Then the decisions are 40 meters of licorice, clean counters by Wednesday, and croissants stay tied down."
+    },
+    {
+     "start": 55.04,
+     "end": 55.78,
+     "speaker": null,
+     "text": "Thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[whisper] Loading model 'large' ...\n\n[whisper] Transcribing ...\n\n[whisper] Done — 10 segments\n\n============================================================\n  Results (10 segments, 49.6s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "whisper|large|diarized": {
+   "backend": "whisper",
+   "model": "large",
+   "diarized": true,
+   "elapsed": 31.7,
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 6.62,
+     "speaker": "SPEAKER_00",
+     "text": "Good morning, everyone, and welcome to the weekly sync of the Lantern and Kettle Imaginary Bakery Guild."
+    },
+    {
+     "start": 7.460000000000002,
+     "end": 13.02,
+     "speaker": "SPEAKER_02",
+     "text": "Morning, Captain Marmalade here. The moon oven reached 400 degrees on Tuesday, and your record?"
+    },
+    {
+     "start": 13.920000000000002,
+     "end": 17.8,
+     "speaker": "SPEAKER_00",
+     "text": "Wonderful, Professor Quibble. How are the cloud croissants coming along?"
+    },
+    {
+     "start": 19.060000000000002,
+     "end": 25.04,
+     "speaker": "SPEAKER_03",
+     "text": "Slowly, they keep floating off the cooling rack, so we tied each one down with licorice string."
+    },
+    {
+     "start": 25.88,
+     "end": 31.5,
+     "speaker": "SPEAKER_01",
+     "text": "Dot Wobblerth speaking. Could we order more licorice? We have only seven meters left."
+    },
+    {
+     "start": 32.660000000000004,
+     "end": 35.92,
+     "speaker": "SPEAKER_00",
+     "text": "Agreed, Dot. Please order 40 meters before Friday."
+    },
+    {
+     "start": 37.44,
+     "end": 43.44,
+     "speaker": "SPEAKER_02",
+     "text": "One more thing. The pretend inspectors from Puddleford visit next Thursday, so the counters must sparkle."
+    },
+    {
+     "start": 44.599999999999994,
+     "end": 47.06,
+     "speaker": "SPEAKER_03",
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 47.82,
+     "end": 54.82,
+     "speaker": "SPEAKER_00",
+     "text": "Then the decisions are 40 meters of licorice, clean counters by Wednesday, and croissants stay tied down."
+    },
+    {
+     "start": 55.04,
+     "end": 55.78,
+     "speaker": "SPEAKER_00",
+     "text": "Thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[whisper] Loading model 'large' ...\n[whisper] Transcribing ...\n\n[whisper] Done — 10 segments\n\n============================================================\n  Diarization: pyannote (pyannote/speaker-diarization-community-1)\n  Speakers: auto-detect\n============================================================\n\n[diarization] Loading pipeline: pyannote/speaker-diarization-community-1\n[diarization] Processing (auto speaker count) ...\n\n[diarization] Done — 4 speakers, 9 segments\n\n============================================================\n  Results (10 segments, 28.1s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "whisper|medium|asr-only": {
+   "backend": "whisper",
+   "model": "medium",
+   "diarized": false,
+   "elapsed": 28.3,
+   "segments": [
+    {
+     "start": 0.6199999999999986,
+     "end": 6.9,
+     "speaker": null,
+     "text": "Good morning, everyone, and welcome to the weekly sync of the Lantern and Kettle Imaginary Bakery Guild."
+    },
+    {
+     "start": 8.1,
+     "end": 13.26,
+     "speaker": null,
+     "text": "Morning, Captain Marmalade here. The moon oven reached 400 degrees on Tuesday. A new record."
+    },
+    {
+     "start": 14.219999999999999,
+     "end": 18.34,
+     "speaker": null,
+     "text": "Wonderful, Professor Quibble. How are the cloud croissants coming along?"
+    },
+    {
+     "start": 19.38,
+     "end": 25.4,
+     "speaker": null,
+     "text": "Slowly, they keep floating off the cooling rack, so we tied each one down with licorice string."
+    },
+    {
+     "start": 26.4,
+     "end": 32.48,
+     "speaker": null,
+     "text": "Dot Wobblerth speaking, could we order more licorice? We have only seven metres left."
+    },
+    {
+     "start": 33.16,
+     "end": 36.24,
+     "speaker": null,
+     "text": "Agreed, Dot. Please order 40 metres before Friday."
+    },
+    {
+     "start": 37.48,
+     "end": 43.76,
+     "speaker": null,
+     "text": "One more thing, the pretend inspectors from Puddleford visit next Thursday, so the counters must sparkle."
+    },
+    {
+     "start": 44.7,
+     "end": 47.44,
+     "speaker": null,
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 48.04,
+     "end": 56.12,
+     "speaker": null,
+     "text": "Then the decisions are 40 metres of licorice, clean counters by Wednesday, and croissants stay tied down. Thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[whisper] Loading model 'medium' ...\n\n[whisper] Transcribing ...\n\n[whisper] Done — 9 segments\n\n============================================================\n  Results (9 segments, 25.8s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "whisper|medium|diarized": {
+   "backend": "whisper",
+   "model": "medium",
+   "diarized": true,
+   "elapsed": 21.9,
+   "segments": [
+    {
+     "start": 0.6199999999999986,
+     "end": 6.9,
+     "speaker": "SPEAKER_00",
+     "text": "Good morning, everyone, and welcome to the weekly sync of the Lantern and Kettle Imaginary Bakery Guild."
+    },
+    {
+     "start": 8.1,
+     "end": 13.26,
+     "speaker": "SPEAKER_02",
+     "text": "Morning, Captain Marmalade here. The moon oven reached 400 degrees on Tuesday. A new record."
+    },
+    {
+     "start": 14.219999999999999,
+     "end": 18.34,
+     "speaker": "SPEAKER_00",
+     "text": "Wonderful, Professor Quibble. How are the cloud croissants coming along?"
+    },
+    {
+     "start": 19.38,
+     "end": 25.4,
+     "speaker": "SPEAKER_03",
+     "text": "Slowly, they keep floating off the cooling rack, so we tied each one down with licorice string."
+    },
+    {
+     "start": 26.4,
+     "end": 32.48,
+     "speaker": "SPEAKER_01",
+     "text": "Dot Wobblerth speaking, could we order more licorice? We have only seven metres left."
+    },
+    {
+     "start": 33.16,
+     "end": 36.24,
+     "speaker": "SPEAKER_00",
+     "text": "Agreed, Dot. Please order 40 metres before Friday."
+    },
+    {
+     "start": 37.48,
+     "end": 43.76,
+     "speaker": "SPEAKER_02",
+     "text": "One more thing, the pretend inspectors from Puddleford visit next Thursday, so the counters must sparkle."
+    },
+    {
+     "start": 44.7,
+     "end": 47.44,
+     "speaker": "SPEAKER_03",
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 48.04,
+     "end": 56.12,
+     "speaker": "SPEAKER_00",
+     "text": "Then the decisions are 40 metres of licorice, clean counters by Wednesday, and croissants stay tied down. Thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[whisper] Loading model 'medium' ...\n[whisper] Transcribing ...\n\n[whisper] Done — 9 segments\n\n============================================================\n  Diarization: pyannote (pyannote/speaker-diarization-community-1)\n  Speakers: auto-detect\n============================================================\n\n[diarization] Loading pipeline: pyannote/speaker-diarization-community-1\n[diarization] Processing (auto speaker count) ...\n\n[diarization] Done — 4 speakers, 9 segments\n\n============================================================\n  Results (9 segments, 18.7s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "whisper|small|asr-only": {
+   "backend": "whisper",
+   "model": "small",
+   "diarized": false,
+   "elapsed": 13.3,
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 6.72,
+     "speaker": null,
+     "text": "Good morning everyone and welcome to the weekly sync of the lantern and kettle imaginary bakery guild."
+    },
+    {
+     "start": 7.54,
+     "end": 13.08,
+     "speaker": null,
+     "text": "Morning, Captain Marmalade here, the moon oven reached 400 degrees on Tuesday, a new record."
+    },
+    {
+     "start": 13.959999999999999,
+     "end": 18.04,
+     "speaker": null,
+     "text": "Wonderful, Professor Quibble, how are the cloud croissants coming along?"
+    },
+    {
+     "start": 19.2,
+     "end": 25.2,
+     "speaker": null,
+     "text": "Slowly, they keep floating off the cooling rack, so we tied each one down with licorice string."
+    },
+    {
+     "start": 25.94,
+     "end": 31.78,
+     "speaker": null,
+     "text": "Dot Wobblrth speaking, could we order more licorice? We have only seven meters left."
+    },
+    {
+     "start": 32.72,
+     "end": 36.06,
+     "speaker": null,
+     "text": "Agreed, dot, please order 40 meters before Friday."
+    },
+    {
+     "start": 37.2,
+     "end": 43.54,
+     "speaker": null,
+     "text": "One more thing, the pretend inspectors from Puddleifert visit next Thursday, so the counters must sparkle."
+    },
+    {
+     "start": 44.32,
+     "end": 47.14,
+     "speaker": null,
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 47.88,
+     "end": 55.9,
+     "speaker": null,
+     "text": "Then the decisions are 40 meters of licorice, clean counters by Wednesday, and croissants stay tied down. Thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[whisper] Loading model 'small' ...\n\n[whisper] Transcribing ...\n\n[whisper] Done — 9 segments\n\n============================================================\n  Results (9 segments, 10.8s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "whisper|small|diarized": {
+   "backend": "whisper",
+   "model": "small",
+   "diarized": true,
+   "elapsed": 15.8,
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 6.72,
+     "speaker": "SPEAKER_00",
+     "text": "Good morning everyone and welcome to the weekly sync of the lantern and kettle imaginary bakery guild."
+    },
+    {
+     "start": 7.54,
+     "end": 13.08,
+     "speaker": "SPEAKER_02",
+     "text": "Morning, Captain Marmalade here, the moon oven reached 400 degrees on Tuesday, a new record."
+    },
+    {
+     "start": 13.959999999999999,
+     "end": 18.04,
+     "speaker": "SPEAKER_00",
+     "text": "Wonderful, Professor Quibble, how are the cloud croissants coming along?"
+    },
+    {
+     "start": 19.2,
+     "end": 25.2,
+     "speaker": "SPEAKER_03",
+     "text": "Slowly, they keep floating off the cooling rack, so we tied each one down with licorice string."
+    },
+    {
+     "start": 25.94,
+     "end": 31.78,
+     "speaker": "SPEAKER_01",
+     "text": "Dot Wobblrth speaking, could we order more licorice? We have only seven meters left."
+    },
+    {
+     "start": 32.72,
+     "end": 36.06,
+     "speaker": "SPEAKER_00",
+     "text": "Agreed, dot, please order 40 meters before Friday."
+    },
+    {
+     "start": 37.2,
+     "end": 43.54,
+     "speaker": "SPEAKER_02",
+     "text": "One more thing, the pretend inspectors from Puddleifert visit next Thursday, so the counters must sparkle."
+    },
+    {
+     "start": 44.32,
+     "end": 47.14,
+     "speaker": "SPEAKER_03",
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 47.88,
+     "end": 55.9,
+     "speaker": "SPEAKER_00",
+     "text": "Then the decisions are 40 meters of licorice, clean counters by Wednesday, and croissants stay tied down. Thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[whisper] Loading model 'small' ...\n[whisper] Transcribing ...\n\n[whisper] Done — 9 segments\n\n============================================================\n  Diarization: pyannote (pyannote/speaker-diarization-community-1)\n  Speakers: auto-detect\n============================================================\n\n[diarization] Loading pipeline: pyannote/speaker-diarization-community-1\n[diarization] Processing (auto speaker count) ...\n\n[diarization] Done — 4 speakers, 9 segments\n\n============================================================\n  Results (9 segments, 12.6s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "whisper|tiny|asr-only": {
+   "backend": "whisper",
+   "model": "tiny",
+   "diarized": false,
+   "elapsed": 7.2,
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 5.9,
+     "speaker": null,
+     "text": "Good morning, everyone, and welcome to the weekly sink of the lantern and kettle imaginary"
+    },
+    {
+     "start": 5.9,
+     "end": 7.0,
+     "speaker": null,
+     "text": "bakery dold."
+    },
+    {
+     "start": 8.26,
+     "end": 12.94,
+     "speaker": null,
+     "text": "Morning, cat and marley to hear the moon often reached 400 degrees on Tuesday and you"
+    },
+    {
+     "start": 12.94,
+     "end": 13.26,
+     "speaker": null,
+     "text": "record."
+    },
+    {
+     "start": 14.4,
+     "end": 18.34,
+     "speaker": null,
+     "text": "Wonderful, professor Quiddell, Calar the Cloud Quasants coming along."
+    },
+    {
+     "start": 19.5,
+     "end": 24.3,
+     "speaker": null,
+     "text": "Slowly, they keep floating off the cooling rack, so we tie each one down with"
+    },
+    {
+     "start": 24.3,
+     "end": 25.44,
+     "speaker": null,
+     "text": "the chorus string."
+    },
+    {
+     "start": 26.44,
+     "end": 32.14,
+     "speaker": null,
+     "text": "That wobble earth's peaking, could we order moorley chorus, we have only seven minutes left."
+    },
+    {
+     "start": 33.22,
+     "end": 36.26,
+     "speaker": null,
+     "text": "Agreed, dot, please order 14 at the 4th Friday."
+    },
+    {
+     "start": 37.54,
+     "end": 42.78,
+     "speaker": null,
+     "text": "One more thing, the pretending specters from Puddleford visit next Thursday, so the counters"
+    },
+    {
+     "start": 42.78,
+     "end": 43.68,
+     "speaker": null,
+     "text": "must sparkle."
+    },
+    {
+     "start": 44.7,
+     "end": 47.46,
+     "speaker": null,
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 48.4,
+     "end": 53.46,
+     "speaker": null,
+     "text": "Then the decisions are, 14 at the 4th of the chorus, clean counters by Wednesday, and"
+    },
+    {
+     "start": 53.46,
+     "end": 55.18,
+     "speaker": null,
+     "text": "the class on state height down."
+    },
+    {
+     "start": 55.34,
+     "end": 56.26,
+     "speaker": null,
+     "text": "Thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[whisper] Loading model 'tiny' ...\n\n[whisper] Transcribing ...\n\n[whisper] Done — 15 segments\n\n============================================================\n  Results (15 segments, 4.7s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "whisper|tiny|diarized": {
+   "backend": "whisper",
+   "model": "tiny",
+   "diarized": true,
+   "elapsed": 13.6,
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 5.9,
+     "speaker": "SPEAKER_00",
+     "text": "Good morning, everyone, and welcome to the weekly sink of the lantern and kettle imaginary"
+    },
+    {
+     "start": 5.9,
+     "end": 7.0,
+     "speaker": "SPEAKER_00",
+     "text": "bakery dold."
+    },
+    {
+     "start": 8.26,
+     "end": 12.94,
+     "speaker": "SPEAKER_02",
+     "text": "Morning, cat and marley to hear the moon often reached 400 degrees on Tuesday and you"
+    },
+    {
+     "start": 12.94,
+     "end": 13.26,
+     "speaker": "SPEAKER_02",
+     "text": "record."
+    },
+    {
+     "start": 14.4,
+     "end": 18.34,
+     "speaker": "SPEAKER_00",
+     "text": "Wonderful, professor Quiddell, Calar the Cloud Quasants coming along."
+    },
+    {
+     "start": 19.5,
+     "end": 24.3,
+     "speaker": "SPEAKER_03",
+     "text": "Slowly, they keep floating off the cooling rack, so we tie each one down with"
+    },
+    {
+     "start": 24.3,
+     "end": 25.44,
+     "speaker": "SPEAKER_03",
+     "text": "the chorus string."
+    },
+    {
+     "start": 26.44,
+     "end": 32.14,
+     "speaker": "SPEAKER_01",
+     "text": "That wobble earth's peaking, could we order moorley chorus, we have only seven minutes left."
+    },
+    {
+     "start": 33.22,
+     "end": 36.26,
+     "speaker": "SPEAKER_00",
+     "text": "Agreed, dot, please order 14 at the 4th Friday."
+    },
+    {
+     "start": 37.54,
+     "end": 42.78,
+     "speaker": "SPEAKER_02",
+     "text": "One more thing, the pretending specters from Puddleford visit next Thursday, so the counters"
+    },
+    {
+     "start": 42.78,
+     "end": 43.68,
+     "speaker": "SPEAKER_02",
+     "text": "must sparkle."
+    },
+    {
+     "start": 44.7,
+     "end": 47.46,
+     "speaker": "SPEAKER_03",
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 48.4,
+     "end": 53.46,
+     "speaker": "SPEAKER_00",
+     "text": "Then the decisions are, 14 at the 4th of the chorus, clean counters by Wednesday, and"
+    },
+    {
+     "start": 53.46,
+     "end": 55.18,
+     "speaker": "SPEAKER_00",
+     "text": "the class on state height down."
+    },
+    {
+     "start": 55.34,
+     "end": 56.26,
+     "speaker": "SPEAKER_00",
+     "text": "Thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[whisper] Loading model 'tiny' ...\n[whisper] Transcribing ...\n\n[whisper] Done — 15 segments\n\n============================================================\n  Diarization: pyannote (pyannote/speaker-diarization-community-1)\n  Speakers: auto-detect\n============================================================\n\n[diarization] Loading pipeline: pyannote/speaker-diarization-community-1\n[diarization] Processing (auto speaker count) ...\n\n[diarization] Done — 4 speakers, 9 segments\n\n============================================================\n  Results (15 segments, 10.4s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "whisper|turbo|asr-only": {
+   "backend": "whisper",
+   "model": "turbo",
+   "diarized": false,
+   "elapsed": 57.7,
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 6.72,
+     "speaker": null,
+     "text": "Good morning, everyone, and welcome to the weekly sink of the Lantern and Kettle Imaginary Bakery Guild."
+    },
+    {
+     "start": 7.500000000000002,
+     "end": 13.16,
+     "speaker": null,
+     "text": "Morning, Captain Marmalade here. The moon oven reached 400 degrees on Tuesday, a new record."
+    },
+    {
+     "start": 13.940000000000001,
+     "end": 18.0,
+     "speaker": null,
+     "text": "Wonderful, Professor Quibble, how are the cloud croissants coming along?"
+    },
+    {
+     "start": 19.24,
+     "end": 25.2,
+     "speaker": null,
+     "text": "Slowly, they keep floating off the cooling rack, so we tied each one down with lycoris string."
+    },
+    {
+     "start": 25.96,
+     "end": 31.8,
+     "speaker": null,
+     "text": "Dot Wobblerth speaking, could we order more lycoris? We have only 7 meters left."
+    },
+    {
+     "start": 32.84,
+     "end": 36.08,
+     "speaker": null,
+     "text": "Agreed, Dot. Please order 40 meters before Friday."
+    },
+    {
+     "start": 37.0,
+     "end": 43.52,
+     "speaker": null,
+     "text": "One more thing, the pretend inspectors from Puddleyford visit next Thursday, so the counters must sparkle."
+    },
+    {
+     "start": 44.26,
+     "end": 47.2,
+     "speaker": null,
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 48.16,
+     "end": 55.02,
+     "speaker": null,
+     "text": "Then the decisions are 40 meters of lycoris, clean counters by Wednesday, and croissants stay tied down."
+    },
+    {
+     "start": 55.2,
+     "end": 55.88,
+     "speaker": null,
+     "text": "Thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[whisper] Loading model 'turbo' ...\n\n[whisper] Transcribing ...\n\n[whisper] Done — 10 segments\n\n============================================================\n  Results (10 segments, 55.0s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  },
+  "whisper|turbo|diarized": {
+   "backend": "whisper",
+   "model": "turbo",
+   "diarized": true,
+   "elapsed": 19.3,
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 6.72,
+     "speaker": "SPEAKER_00",
+     "text": "Good morning, everyone, and welcome to the weekly sink of the Lantern and Kettle Imaginary Bakery Guild."
+    },
+    {
+     "start": 7.500000000000002,
+     "end": 13.16,
+     "speaker": "SPEAKER_02",
+     "text": "Morning, Captain Marmalade here. The moon oven reached 400 degrees on Tuesday, a new record."
+    },
+    {
+     "start": 13.940000000000001,
+     "end": 18.0,
+     "speaker": "SPEAKER_00",
+     "text": "Wonderful, Professor Quibble, how are the cloud croissants coming along?"
+    },
+    {
+     "start": 19.24,
+     "end": 25.2,
+     "speaker": "SPEAKER_03",
+     "text": "Slowly, they keep floating off the cooling rack, so we tied each one down with lycoris string."
+    },
+    {
+     "start": 25.96,
+     "end": 31.8,
+     "speaker": "SPEAKER_01",
+     "text": "Dot Wobblerth speaking, could we order more lycoris? We have only 7 meters left."
+    },
+    {
+     "start": 32.84,
+     "end": 36.08,
+     "speaker": "SPEAKER_00",
+     "text": "Agreed, Dot. Please order 40 meters before Friday."
+    },
+    {
+     "start": 37.0,
+     "end": 43.52,
+     "speaker": "SPEAKER_02",
+     "text": "One more thing, the pretend inspectors from Puddleyford visit next Thursday, so the counters must sparkle."
+    },
+    {
+     "start": 44.26,
+     "end": 47.2,
+     "speaker": "SPEAKER_03",
+     "text": "I will polish the counters on Wednesday evening."
+    },
+    {
+     "start": 48.16,
+     "end": 55.02,
+     "speaker": "SPEAKER_00",
+     "text": "Then the decisions are 40 meters of lycoris, clean counters by Wednesday, and croissants stay tied down."
+    },
+    {
+     "start": 55.2,
+     "end": 55.88,
+     "speaker": "SPEAKER_00",
+     "text": "Thank you all."
+    }
+   ],
+   "log": "============================================================\n  Preprocessing\n  Steps: high-pass 80 Hz → normalize → -3.0 dBFS\n============================================================\n\n[preprocess] Loading: fictional_meeting.wav\n[preprocess] Duration: 58.4s, sample rate: 16000 Hz\n[preprocess] High-pass filter applied: cutoff 80 Hz, order 2\n[preprocess] Normalization: peak was -5.3 dBFS → applied +2.3 dB gain → target -3.0 dBFS\n\n============================================================\n  ASR Backend: whisper\n  Audio: fictional_meeting.wav\n============================================================\n\n[whisper] Loading model 'turbo' ...\n[whisper] Transcribing ...\n\n[whisper] Done — 10 segments\n\n============================================================\n  Diarization: pyannote (pyannote/speaker-diarization-community-1)\n  Speakers: auto-detect\n============================================================\n\n[diarization] Loading pipeline: pyannote/speaker-diarization-community-1\n[diarization] Processing (auto speaker count) ...\n\n[diarization] Done — 4 speakers, 9 segments\n\n============================================================\n  Results (10 segments, 16.4s processing)\n============================================================\n\n[output] JSON written to out.json\n\n✅  Done — exit code 0.\n",
+   "date": "2026-12-02"
+  }
+ }
+}

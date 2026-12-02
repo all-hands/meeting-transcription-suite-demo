@@ -1,0 +1,41 @@
+{
+  "builtin_prompts": [
+    {
+      "id": "executive_summary",
+      "name": "Executive Summary",
+      "icon": "📋",
+      "prompt": "Provide a concise executive summary of this meeting transcript. Include:\n\n1. **Meeting Overview**: What was this meeting about? (2-3 sentences)\n2. **Key Topics Discussed**: List the main topics covered\n3. **Decisions Made**: Any decisions that were reached\n4. **Action Items**: Tasks assigned, with responsible parties if mentioned\n5. **Next Steps**: What happens after this meeting?\n\nKeep the summary clear and actionable. Use bullet points where appropriate."
+    },
+    {
+      "id": "action_items",
+      "name": "Action Items & Decisions",
+      "icon": "✅",
+      "prompt": "Extract all action items and decisions from this meeting transcript.\n\nFormat your response as:\n\n## Decisions Made\n- List each decision clearly\n- Include any context or reasoning mentioned\n\n## Action Items\nFor each action item, provide:\n- **Task**: What needs to be done\n- **Owner**: Who is responsible (if mentioned)\n- **Deadline**: When it's due (if mentioned)\n- **Context**: Brief context from the discussion\n\n## Open Questions\n- List any unresolved questions or items needing follow-up"
+    },
+    {
+      "id": "speaker_breakdown",
+      "name": "Speaker Analysis",
+      "icon": "👥",
+      "prompt": "Analyze the speakers in this transcript:\n\n1. **Speaker Identification**: List each speaker and try to identify their role based on context\n2. **Contribution Summary**: For each speaker, summarize their main contributions/points\n3. **Speaking Patterns**: Who spoke most? Who facilitated? Any notable dynamics?\n4. **Key Quotes**: Include 1-2 notable quotes per speaker that capture their perspective\n\nIf speaker labels are generic (SPEAKER_00, etc.), try to infer roles from context."
+    },
+    {
+      "id": "risks_and_open_questions",
+      "name": "Risks & Open Questions",
+      "icon": "❓",
+      "prompt": "List the risks, open questions and unchecked assumptions in this meeting transcript.\n\n1. **Risks**: What could go wrong, and what was said about it?\n2. **Open Questions**: What was left unresolved?\n3. **Assumptions**: What was taken for granted without being checked?\n4. **Follow-up**: Who should look into each item, if the transcript says so?"
+    },
+    {
+      "id": "follow_up_email",
+      "name": "Follow-up Email",
+      "icon": "✉️",
+      "prompt": "Draft a short follow-up email to the participants of this meeting. Include a one-line summary of the meeting, the decisions made, each action item with its owner and deadline (where mentioned), and the date of the next meeting if one was agreed. Keep it under 150 words and do not add details the transcript does not contain."
+    },
+    {
+      "id": "meeting_quality",
+      "name": "Meeting Quality Assessment",
+      "icon": "📊",
+      "prompt": "Assess the quality and effectiveness of this meeting:\n\n1. **Meeting Structure**: Was there a clear agenda? Was it followed?\n2. **Participation**: Was discussion balanced? Did everyone contribute?\n3. **Time Usage**: Were topics covered efficiently? Any tangents?\n4. **Outcomes**: Were clear decisions made? Are next steps defined?\n5. **Communication**: Was communication clear? Any misunderstandings?\n6. **Suggestions**: How could future meetings be more effective?\n\nRate overall meeting effectiveness: Poor / Fair / Good / Excellent, with justification."
+    }
+  ],
+  "custom_prompts": []
+}
